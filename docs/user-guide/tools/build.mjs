@@ -4,6 +4,15 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { marked } from "marked";
 import { chromium } from "@playwright/test";
 
+const slug = (text) => text.toLowerCase().replace(/<[^>]+>/g, "").replace(/[^\p{L}\p{N}\s-]/gu, "").trim().replace(/\s/g, "-");
+marked.use({
+  renderer: {
+    heading({ tokens, depth, text }) {
+      return `<h${depth} id="${slug(text)}">${this.parser.parseInline(tokens)}</h${depth}>\n`;
+    },
+  },
+});
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FONTS = path.resolve(ROOT, "../../packages/ui/src/assets/fonts");
 const OUT = path.join(ROOT, "dist");

@@ -1,0 +1,90 @@
+[
+ {
+  "n": 1,
+  "file": "transfer-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"الخزينة\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "transfer-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"السندات النقدية\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 3,
+  "file": "transfer-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"سند جديد\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 4,
+  "file": "transfer-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Transfer between treasuries",
+  "target": "- button \"تحويل بين الخزائن تحويل مبلغ بين خزينتين داخل المنشأة\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 5,
+  "file": "transfer-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "amount, from the cash box, to the bank",
+  "target": "- textbox \"المبلغ\": ¦ - combobox \"من الخزينة *\": الخزينة الرئيسية (CASH-001) ¦ - combobox \"إلى الخزينة *\": البنك الأهلي — جاري (BANK-001)",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 6,
+  "file": "transfer-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "create and confirm",
+  "target": "- button \"إنشاء وتأكيد\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 7,
+  "file": "transfer-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "the transfer in the list",
+  "target": "- row \"CV-001016 2026-11-16 تحويل بين الخزائن بدون طرف محدد الخزينة الرئيسية ← البنك الأهلي — جاري 5,000.00 ج.م مؤكد عرض CV-001016\":",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 8,
+  "file": "transfer-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"المالية والإقفال\"",
+  "url": "/treasury/treasury-vouchers/ce0a85b5-dfad-44d3-8502-a990cbceefc8"
+ },
+ {
+  "n": 9,
+  "file": "transfer-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"القيود المحاسبية\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 10,
+  "file": "transfer-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001016",
+  "target": "- row \"JE-001969 2026-11-16 تحويل بين الخزائن الخزينة CV-001016 5,000.00 ج.م مرحل إجراءات JE-001969\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 11,
+  "file": "transfer-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "bank debited, cash box credited",
+  "target": "- table:",
+  "url": "/money/journals/JE-001969"
+ }
+]

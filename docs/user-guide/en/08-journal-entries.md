@@ -181,16 +181,17 @@ Who does this: the accountant, after the manager agrees.
 
 You cannot edit or delete a posted entry. To cancel it, you **reverse** it. Mezan posts a mirror entry: every debit becomes a credit, and every credit a debit. Then you post the correct entry.
 
-1. Open the entry you want to cancel.
-2. Click **Reverse entry** («عكس القيد»).
+1. Open the entry you want to cancel. **Do not use Reverse entry in the ⋮ menu of the list.** That menu has no date box and always uses today.
+2. At the top of the entry, click **Reverse entry** («عكس القيد»).
 
    ![Reverse entry](../images/en/steps/journal-10.jpg)
 
 3. A window opens: **Reverse this entry?** («عكس هذا القيد؟»).
-4. Check **Reversal date** («تاريخ العكس»). It shows today. It cannot be before the date of the original entry.
+4. Check **Reversal date** («تاريخ العكس»). It shows today. It cannot be before the date of the original entry. The box has a calendar icon. Click it and choose the day (see "Computer basics", "Typing dates").
    - If the original entry is dated in this month, keep today.
    - If the original entry is dated in an earlier month that is still open, change it to the original entry's date. Then the mistake and its fix are in the same month.
    - If that earlier month is closed, stop. Click **Go back** («رجوع») and ask your manager.
+   - If Mezan says **The earliest open day is …; it has been put in the date field.** («أقرب يوم مفتوح هو …، ووُضع في حقل التاريخ.») and puts a date in the box by itself, stop. Click **Go back** («رجوع») and ask your manager.
 5. Click **Reverse entry** («عكس القيد») in the window. To leave without reversing, click **Go back** («رجوع»).
 
    ![Choose the date and confirm](../images/en/steps/journal-11.jpg)
@@ -217,7 +218,7 @@ Some entries in the list have the status **Draft** («مسودة»). Click **Dra
 
 ![The Draft filter](../images/en/steps/journal-14.jpg)
 
-A draft is **not** in the books. Drafts come from recurring templates (see below) or from data brought in by your company.
+A draft is **not** in the books. Drafts come from recurring templates (see below) or from data brought in by your company. You cannot post a draft from any screen.
 
 When you open a draft, you see **Delete** («حذف»), **Edit** («تعديل»), **Print** («طباعة») and **Save as recurring template** («حفظ كقالب متكرر»). There is **no Post button** on a draft.
 
@@ -229,35 +230,16 @@ When you open a draft, you see **Delete** («حذف»), **Edit** («تعديل»
 
 **What to do with a draft:**
 
-- **First look at the Source column.** If it does not say **Manual entry** («قيد يدوي»), a template or the system made the draft. Do not edit or delete it. Tell your manager.
-- **If the draft is wrong or not needed:** click **Delete** («حذف»). Mezan asks **Delete this draft entry?** («حذف القيد المسودة؟»). Confirm. It is gone for good.
-- **If the draft must go into the books:** do not try to post it yourself. Write down its number and tell your manager.
+- **A draft you created by mistake:** you may delete it. Click **Delete** («حذف»). Mezan asks **Delete this draft entry?** («حذف القيد المسودة؟»). Confirm. It is gone for good.
+- **A draft you did not create:** do not edit or delete it. Write down its number and tell your manager.
+- **If the draft must go into the books:** write the entry again as a new manual entry (see "How to write and post a journal entry"). Your manager deletes the draft.
 
 A draft left in a month stops that month from being closed. See "Month-end".
 
 ## Recurring templates
 
-Some entries repeat every month, for example rent or a monthly accrual. A **recurring template** («قالب») saves the lines so nobody types them again.
+Some entries repeat every month, for example rent or a monthly accrual. Mezan has **recurring templates** («قالب») for them. **Do not use them for month-end entries.** A template makes **draft** entries, and Mezan cannot post a draft from any screen.
 
-### How to save an entry as a template
+For every month-end entry, write a **manual journal entry** as shown above. Post it yourself, dated the last day of the month.
 
-Who does this: the accountant, when the manager asks.
-
-1. Open a posted entry that has the right lines.
-2. Click **Save as recurring template** («حفظ كقالب متكرر»).
-3. A window opens: **Save this entry as a recurring template** («حفظ هذا القيد كقالب متكرر»).
-4. In **Name** («الاسم»), type a clear name. Example: `Warehouse rent`.
-5. In **Frequency** («التكرار»), choose **Monthly** («شهري»), **Quarterly** («ربع سنوي») or **Yearly** («سنوي»).
-6. In **Start date** («تاريخ البداية»), choose the first month.
-7. Switch on **Auto-reverse next period (for accruals)** («عكس تلقائي بالفترة التالية (للاستحقاقات)») only if your manager says so.
-8. Click **Save** («حفظ»).
-
-**You should see:** **The entry was saved as a recurring template.** («تم حفظ القيد كقالب متكرر.»)
-
-If Mezan refuses, your account may not handle templates. Ask your manager to save it.
-
-### Generating the monthly entries
-
-Your manager does this. The manager opens **Recurring journals** («القيود المتكررة») and clicks **Generate due drafts** («توليد المسودات المستحقة»).
-
-The result is **draft** entries. A draft cannot be posted from the Journal entries screen. If you see a draft made by a template, do not post it, edit it or delete it. Tell your manager, and give them its number.
+If a template has already made drafts, do not edit or post them. Give their numbers to your manager. Your manager deletes them, because they are not in the books. Then you write the manual entries.

@@ -14,7 +14,7 @@ This guide teaches you to use **Mezan**, your company's accounting system. You d
 
 ## Seven rules that keep the books safe
 
-1. **A draft is safe. Confirming is serious.** You can change or delete a draft. When you **confirm** or **post** a document, it goes into the books. After that you cannot change it.
+1. **A draft is safe. Confirming is serious.** You can change a draft, and you can delete a draft you created by mistake. A draft you did not create: tell your manager. When you **confirm** or **post** a document, it goes into the books. After that you cannot change it.
 2. **Some screens have no draft.** Cash and bank vouchers (**Create and confirm** «إنشاء وتأكيد») and manual journal entries (**Post entry** «ترحيل القيد») go into the books the moment you click. Check everything **before** that click.
 3. **Never try to delete a mistake. Reverse it.** A posted mistake is fixed by making the opposite entry. Chapter "Fixing mistakes" shows how.
 4. **Always pick from the list.** When a box shows a list (customer, supplier, item, account), choose from the list. Do not just type a name and move on.

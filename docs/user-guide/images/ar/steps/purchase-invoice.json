@@ -1,0 +1,98 @@
+[
+ {
+  "n": 1,
+  "file": "purchase-invoice-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Buying & supply",
+  "target": "- button \"الشراء والتوريد\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "purchase-invoice-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the Daily work menu",
+  "target": "- button \"الشغل اليومي\"",
+  "url": "/buy/purchases-hub"
+ },
+ {
+  "n": 3,
+  "file": "purchase-invoice-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Purchase invoices",
+  "target": "- menuitem \"فواتير المشتريات\"",
+  "url": "/buy/purchases-hub"
+ },
+ {
+  "n": 4,
+  "file": "purchase-invoice-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "new purchase invoice",
+  "target": "- button \"فاتورة مشتريات جديدة\"",
+  "url": "/buy/purchase-invoices"
+ },
+ {
+  "n": 5,
+  "file": "purchase-invoice-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "type it in by hand, continue",
+  "target": "- button \"إنشاء فاتورة جديدة إدخال بنود الفاتورة يدوياً\" [pressed] ¦ - button \"متابعة\"",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 6,
+  "file": "purchase-invoice-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "pick the supplier",
+  "target": "- combobox \"المورد *\": مطبعة النيل للورق",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 7,
+  "file": "purchase-invoice-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "a stock line: item, quantity, unit cost, VAT 14%",
+  "target": "- radio \"مخزني\" [checked] ¦ - combobox \"الصنف\": أرز مصري 1 كجم ¦ - textbox \"الكمية\": ¦ - textbox \"التكلفة\": ¦ - combobox \"الضريبة\": ضريبة القيمة المضافة · 14٪",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 8,
+  "file": "purchase-invoice-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "the number printed on the supplier's paper invoice",
+  "target": "- textbox \"رقم فاتورة المورد\": F-1187",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 9,
+  "file": "purchase-invoice-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "save draft",
+  "target": "- button \"حفظ مسودة\"",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 10,
+  "file": "purchase-invoice-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "the draft is in the list: open it",
+  "target": "- row \"PI-000318 مطبعة النيل للورق 16/11/2026 684.00 ج.م — مسودة نادية شفيق إجراءات الفاتورة PI-000318\":",
+  "url": "/buy/purchase-invoices"
+ },
+ {
+  "n": 11,
+  "file": "purchase-invoice-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "confirm the invoice",
+  "target": "- button \"تأكيد الفاتورة\"",
+  "url": "/buy/purchase-invoices/PI-000318"
+ },
+ {
+  "n": 12,
+  "file": "purchase-invoice-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "status Confirmed: stock went up and you now owe the supplier",
+  "target": "- heading \"فاتورة مشتريات PI-000318\" [level=1] ¦ - text: مؤكد",
+  "url": "/buy/purchase-invoices/PI-000318"
+ }
+]

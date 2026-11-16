@@ -1,0 +1,90 @@
+[
+ {
+  "n": 1,
+  "file": "cheque-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"الخزينة\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "cheque-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cheque register",
+  "target": "- button \"سجل الشيكات\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 3,
+  "file": "cheque-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new cheque",
+  "target": "- button \"شيك جديد\"",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 4,
+  "file": "cheque-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "a cheque you received from a customer",
+  "target": "- button \"واردة شيك مستلم من عميل\"",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 5,
+  "file": "cheque-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "customer, cheque number, bank, amount, due date, branch",
+  "target": "- combobox \"اختر العميل...\": مكتبة الشروق للأدوات المكتبية ¦ - textbox \"رقم الشيك *\": ¦ - textbox \"اسم البنك *\": بنك مصر ¦ - textbox \"المبلغ\": ¦ - textbox \"تاريخ الاستحقاق *\": ¦ - combobox \"اختر الفرع...\": الفرع الرئيسي",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 6,
+  "file": "cheque-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "save the cheque",
+  "target": "- button \"حفظ الشيك\"",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 7,
+  "file": "cheque-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "saved: status Pending",
+  "target": "- row \"7351151 مكتبة الشروق للأدوات المكتبية 1,000.00 ج.م 2026-12-16 بنك مصر واردة قيد الانتظار 2026-11-16 إجراءات 7351151\":",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 8,
+  "file": "cheque-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "row menu: Deposit at the bank",
+  "target": "- menuitem \"إيداع في البنك\"",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 9,
+  "file": "cheque-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "status: At the bank for collection",
+  "target": "- text: تحت التحصيل بالبنك",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 10,
+  "file": "cheque-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "row menu: Confirm collection",
+  "target": "- menuitem \"تأكيد التحصيل\"",
+  "url": "/treasury/cheques"
+ },
+ {
+  "n": 11,
+  "file": "cheque-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "status: Collected",
+  "target": "- text: محصل",
+  "url": "/treasury/cheques"
+ }
+]

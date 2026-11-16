@@ -48,17 +48,18 @@ Who does this: the accountant.
 2. Check that each one is in Mezan and **confirmed** or **posted**.
 3. If your company runs payroll in Mezan, check with your manager that the month's payroll is approved.
 4. Look for drafts. In each list (sales invoices, purchase invoices, cash vouchers, journal entries), click the **Draft** («مسودة») filter.
-5. Write down each draft of the month and give the list to your manager. Your manager decides what happens to each one.
+5. Write down each draft of the month. A draft you created by mistake, you may delete. Give your manager the list of the other drafts. Your manager decides what happens to each one.
+6. Record every sales and purchase return before the month ends. A return is always dated today. It cannot be back-dated.
 
-A draft left in the month stops the month from closing. Do not post or delete a journal-entry draft yourself. See "Journal entries", "Draft entries".
+A draft left in the month stops the month from closing. See "Journal entries", "Draft entries".
 
 ## Step 2: Month-end entries
 
 Who does this: the accountant prepares. The manager runs the ones that need a manager.
 
-Some costs belong to the month but no paper arrives for them. Mezan posts them in runs at month-end. Do each one that your company uses, dated the last day of the month:
+Some costs belong to the month but no paper arrives for them. Do each one that your company uses, dated the last day of the month:
 
-- **Recurring entries.** Ask your manager to generate this month's entries from **Recurring journals** («القيود المتكررة») and put them in the books. See "Journal entries", "Recurring templates".
+- **Recurring entries**, such as rent or accruals. Write each one as a manual journal entry. Do not use **Recurring journals** («القيود المتكررة»): its drafts cannot be posted. See "Journal entries", "Recurring templates".
 - **Depreciation of fixed assets.** See "Fixed assets", "How to run the monthly depreciation".
 - **Write-down of old stock.** See "Stock", "How to run the monthly write-down of old stock".
 - **Contract revenue.** See "Contracting", "How to run revenue recognition at month end".
@@ -145,7 +146,7 @@ If you are not sure about the column mapping, stop and ask your manager. A wrong
 
    ![For review and Matched](../images/en/steps/bank-rec-09.jpg)
 
-6. On **For review**, read the first line. On the left is the bank line. Next to it is the movement Mezan suggests.
+6. On **For review**, read the first line. It shows the bank line and, next to it, the movement Mezan suggests.
 7. If they are the same money (same amount, close date), click **Accept** («قبول»).
 
    ![Accept](../images/en/steps/bank-rec-10.jpg)
@@ -220,6 +221,7 @@ Who does this: the accountant prints it. Only the manager files it.
 2. Choose the whole month in **Period** («الفترة»).
 3. Click **Print** («طباعة») or **Export Excel** («تصدير Excel»).
 4. Give it to your manager.
+5. Your manager posts the VAT offset entry (clears input VAT 1400 against 2200) before paying the net amount. See "Accounting in plain words", "VAT in one minute".
 
 Do **not** click **File this period's return** («تقديم إقرار هذه الفترة»). After filing, Mezan refuses any posting dated in that month. Your manager files it after the tax return is really sent.
 
@@ -259,7 +261,7 @@ The **Close workspace** («مساحة الإقفال») runs a list of checks on
 
 The checks include:
 
-- **Unposted documents** («المستندات غير المرحَّلة»): drafts left in the month.
+- **Unposted documents** («المستندات غير المرحَّلة»): drafts left in the month. Drafts made by a recurring template: your manager deletes them. Then you write the manual entries.
 - **Documents awaiting approval** («مستندات بانتظار الاعتماد»).
 - **Sub-ledgers tie to their control accounts** («مطابقة الدفاتر المساعدة مع حسابات المراقبة»): step 5.
 - **Trial balance balances** («توازن ميزان المراجعة»): step 6.

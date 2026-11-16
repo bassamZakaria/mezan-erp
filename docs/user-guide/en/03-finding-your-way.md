@@ -54,7 +54,7 @@ Who does this: everyone.
 
 If the top row is too long for your screen, the last tabs go into **More screens** («شاشات إضافية»).
 
-**The sign ›** in this guide means "then". For example, **Selling & collecting › Price lists** means: click **Selling & collecting** in the side column. Then click **Price lists** at the top.
+**The sign ›** in this guide means "then". For example, **Selling & collecting › Settings › Price lists** means: click **Selling & collecting** in the side column. Then click **Settings** at the top, and click **Price lists** in the menu.
 
 ### You only see what you are allowed to use
 

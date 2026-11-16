@@ -1,0 +1,154 @@
+[
+ {
+  "n": 1,
+  "file": "signin-01.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "type your work email",
+  "target": "- textbox \"Email\":",
+  "url": "/"
+ },
+ {
+  "n": 2,
+  "file": "signin-02.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "type your password",
+  "target": "- textbox \"Password\"",
+  "url": "/"
+ },
+ {
+  "n": 3,
+  "file": "signin-03.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "eye button shows what you typed",
+  "target": "- button \"Show password\"",
+  "url": "/"
+ },
+ {
+  "n": 4,
+  "file": "signin-04.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "password now visible",
+  "target": "- textbox \"Password\": Wrong-pass-1",
+  "url": "/"
+ },
+ {
+  "n": 5,
+  "file": "signin-05.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "click sign in",
+  "target": "- button \"Sign in\"",
+  "url": "/"
+ },
+ {
+  "n": 6,
+  "file": "signin-06.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "wrong password message",
+  "target": "- alert: The email or password is incorrect.",
+  "url": "/"
+ },
+ {
+  "n": 7,
+  "file": "signin-07.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "forgot your password link",
+  "target": "- button \"Forgot your password?\"",
+  "url": "/"
+ },
+ {
+  "n": 8,
+  "file": "signin-08.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "forgot password screen",
+  "target": "- button \"Send the link\"",
+  "url": "/"
+ },
+ {
+  "n": 9,
+  "file": "signin-09.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "sign in with the right password",
+  "target": "- button \"Sign in\"",
+  "url": "/"
+ },
+ {
+  "n": 10,
+  "file": "signin-10.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "dashboard after sign-in",
+  "target": "- heading \"Welcome, Mona · have a good day\" [level=1]",
+  "url": "/dashboard"
+ },
+ {
+  "n": 11,
+  "file": "signin-11.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "sign out",
+  "target": "- button \"Sign out\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 12,
+  "file": "signin-12.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "next time: the screen remembers who worked here",
+  "target": "- radiogroup \"Who is working now?\":",
+  "url": "/dashboard"
+ },
+ {
+  "n": 13,
+  "file": "signin-13.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "a different person clicks Someone else",
+  "target": "- button \"Someone else\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 14,
+  "file": "signin-14.jpg",
+  "persona": "nadia.shafik",
+  "note": "admin: add a user",
+  "target": "- button \"Add a user\"",
+  "url": "/setup/users"
+ },
+ {
+  "n": 15,
+  "file": "signin-15.jpg",
+  "persona": "nadia.shafik",
+  "note": "fill name, email, role; leave password empty",
+  "target": "- textbox \"Email * This address is the login. It must sit in one of the domains allowed in Settings.\": ¦ - button \"Save the user\"",
+  "url": "/setup/users"
+ },
+ {
+  "n": 16,
+  "file": "signin-16.jpg",
+  "persona": "nadia.shafik",
+  "note": "the system shows a one-time temporary password: hand it to the new user",
+  "target": "- dialog \"Temporary password for سارة وجدي\":",
+  "url": "/setup/users"
+ },
+ {
+  "n": 17,
+  "file": "signin-17.jpg",
+  "persona": "new user (Accountant role)",
+  "note": "first sign-in: change the temporary password",
+  "target": "- heading \"Change your temporary password\" [level=1]",
+  "url": "/dashboard"
+ },
+ {
+  "n": 18,
+  "file": "signin-18.jpg",
+  "persona": "new user (Accountant role)",
+  "note": "type the temporary one, then the new one twice; save and continue",
+  "target": "- button \"Save and continue\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 19,
+  "file": "signin-19.jpg",
+  "persona": "new user (Accountant role)",
+  "note": "the new user is in",
+  "target": "- heading \"Welcome, سارة · have a good day\" [level=1]",
+  "url": "/dashboard"
+ }
+]

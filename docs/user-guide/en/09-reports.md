@@ -46,7 +46,7 @@ All reports work the same way.
 
 **Run report** («عرض التقرير»). Some reports show nothing until you click it. You see: **Choose your filters, then press “Run report” to see the results.** («اختر الفلاتر ثم اضغط “عرض التقرير” لعرض النتائج.») Set the dates, then click **Run report**.
 
-**Print and export.** At the top right of the report:
+**Print and export.** At the top of the report:
 
 - **Print** («طباعة»): opens the print window.
 - **Export Excel** («تصدير Excel»): saves an Excel file in your **Downloads** folder.
@@ -58,7 +58,7 @@ Who does this: the accountant, every week and at month-end.
 
 The **trial balance** lists every account with its total debit or credit. If the books are healthy, total debit equals total credit.
 
-1. In the side column (on the left in English, on the right in Arabic), click **Finance & closing** («المالية والإقفال»).
+1. In the side column, click **Finance & closing** («المالية والإقفال»).
 
    ![Finance & closing](../images/en/steps/reports-01.jpg)
 
@@ -93,7 +93,7 @@ If you see **The books do NOT balance — review the posted entries** («الد�
 
 ### How to print or save the trial balance
 
-1. After you run it, look at the top right.
+1. After you run it, look at the top of the report.
 2. Click **Print** («طباعة») to print, or **Export Excel** («تصدير Excel») to save a file.
 
 ![Print and export](../images/en/steps/reports-07.jpg)
@@ -212,7 +212,7 @@ The **aging** report shows how much each customer owes, and how late it is.
 
 ![The customer aging table](../images/en/steps/reports-22.jpg)
 
-**How to read it:** the days count from the invoice's **due date**. **Current** («جاري») means not due yet **or up to 30 days late**. Money in the right-hand columns is old. Call those customers first.
+**How to read it:** the days count from the invoice's **due date**. **Current** («جاري») means not due yet **or up to 30 days late**. Money in **91–120 days** («91-120 يوم») and **Over 120 days** («أكثر من 120 يوم») is old. Call those customers first.
 
 **What "good" looks like:** the report total equals account 1105 (customers) in the trial balance. Use the same date for both. The report shows this check itself. If they differ, tell your manager.
 

@@ -87,12 +87,13 @@ Now the customer owes nothing.
 - **Output VAT** («ضريبة المخرجات»): the 14% you add to your **sales**. You collect it from customers and owe it to the tax office. It goes to **2200**.
 - **Input VAT** («ضريبة المدخلات»): the VAT you pay on your **purchases**. You can deduct it. It goes to **1400**.
 - Each month: **output − input = what you pay** the tax office. Mezan shows this in the **VAT return** report.
+- **Ask your manager before you pay VAT.** Paying VAT lowers only account 2200. Your manager first posts a manual journal entry that clears the input VAT (1400) against 2200. Then you pay the net amount from the VAT return.
 
 ## Withholding tax in one minute
 
-When you pay some suppliers, the law asks you to **keep back a small percentage** and pay it to the tax office instead. Mezan calls this **withholding tax** («ضريبة الخصم والتحصيل»). You enter it on the supplier payment. The supplier receives the rest. The withheld amount goes to **2210** until you pay it to the tax office.
+When you pay some suppliers, the law asks you to **keep back a small percentage** and pay it to the tax office instead. Mezan calls this **withholding tax** («ضريبة الخصم والتحصيل»). The tax is worked out only on the amount **before VAT**. Type a rate on the supplier payment **only for a supplier who charges no VAT**. If the supplier charges VAT, do not type a rate. Ask your manager. See "Suppliers and purchases", "How to pay a supplier". The supplier receives the rest. The withheld amount goes to **2210** until you pay it to the tax office.
 
-**Paying it to the tax office:** do not use the **Payment to the tax authority** («دفع لمصلحة الضرائب») voucher. That voucher is only for VAT: it always reduces account 2200. The same goes for salary tax (2191) and social insurance (2192). Ask your manager to record these payments.
+**Paying it to the tax office:** do not use the **Payment to the tax authority** («دفع لمصلحة الضرائب») voucher. That voucher is only for VAT: it always reduces account 2200, and Mezan does not clear 1400 against 2200 by itself. The same goes for salary tax (2191) and social insurance (2192). Ask your manager to record these payments.
 
 ## Periods: months that are open or closed
 

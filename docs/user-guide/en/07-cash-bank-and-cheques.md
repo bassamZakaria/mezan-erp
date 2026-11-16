@@ -17,7 +17,7 @@ In this chapter:
 
 ## Before you start
 
-- All these screens are in the side column (on the left in English, on the right in Arabic), under **Treasury** («الخزينة»).
+- All these screens are in the side column, under **Treasury** («الخزينة»).
 - At the top you see **Overview** («نظرة عامة»), **Cash vouchers** («السندات النقدية»), **Cheque register** («سجل الشيكات») and **Treasury accounts** («حسابات الخزينة»).
 - **Cheque register** is a separate part of Mezan. If it is missing, your company may not have it. Ask your manager.
 - If you cannot find a screen, click **All screens** («كل الشاشات») in the side column and type the screen's name.
@@ -27,7 +27,7 @@ In this chapter:
 
 Mezan calls every place that holds money a **treasury account** («حساب خزينة»). There are two kinds:
 
-- a **cash box** («صندوق نقدي»), such as the drawer in the shop, type **Cash** («نقدي»);
+- a **cash box** («خزينة نقدية»), such as the drawer in the shop, type **Cash** («نقدي»);
 - a **bank account** («حساب بنكي»), type **Bank** («بنكي»).
 
 To see them, click **Treasury** («الخزينة») in the side column. At the top, click **Treasury accounts** («حسابات الخزينة»).
@@ -81,13 +81,13 @@ A **voucher** («سند») records money that comes in or goes out of a cash box
 | Voucher type | Arabic | When to use it |
 |---|---|---|
 | **Collect from customer** | «تحصيل من عميل» | A customer pays you. Link it to their invoices afterwards. |
-| **Pay supplier** | «دفع لمورد» | You pay a supplier. It can hold back withholding tax. See "Suppliers and purchases". |
+| **Pay supplier** | «دفع لمورد» | You pay a supplier. It can hold back withholding tax, but only if the supplier charges no VAT. For any other supplier, ask your manager. See "Suppliers and purchases". |
 | **Refund a customer** | «رد مبلغ لعميل» | You give back money a customer paid by mistake. Ask your manager first. For goods that came back, do not use it: refund from the sales return (see "Customers and sales"). Using both pays the customer twice. |
 | **Refund from supplier** | «استرداد من مورد» | A supplier gives you money back, for example after a purchase return. |
 | **Other expense** | «مصروف آخر» | You pay a cost that is not a supplier invoice: rent, repairs, electricity, delivery. |
 | **Other income** | «إيراد آخر» | You receive money that is not from a sale, for example a bank gift. |
 | **Transfer between treasuries** | «تحويل بين الخزائن» | You move money between your own cash boxes and banks. |
-| **Payment to the tax authority** | «دفع لمصلحة الضرائب» | Use it **only to pay VAT**. It always lowers the VAT you owe (account 2200). Do not use it for withholding tax, salary tax or social insurance. For those, ask your manager. |
+| **Payment to the tax authority** | «دفع لمصلحة الضرائب» | Use it **only to pay VAT**. It lowers only the VAT you owe (account 2200). At month-end your manager clears the input VAT (1400) against 2200 with a manual journal entry. Ask your manager before you pay VAT. Do not use it for withholding tax, salary tax or social insurance. For those, ask your manager. |
 | **Partner capital injection** | «ضخ رأس مال من الشريك» | An owner puts money into the company. |
 | **Partner drawings** | «سحب شخصي للشريك» | An owner takes money out for personal use. |
 | **Advance from a contracting customer** | «دفعة مقدمة من عميل مقاولات» | A contracting customer pays before work is done. It needs a project. |
@@ -100,7 +100,7 @@ Ask your manager before you use the last three types.
 2. **Treasury account \*** («حساب الخزينة *») always starts with the first cash box. Check that it is the box that really holds the money.
 3. **Date \*** («التاريخ *») is a text box. Type the date as year-month-day, for example `2026-11-16`.
 
-A posted voucher cannot be changed. If it is wrong, your manager uses **Reverse voucher** («عكس السند»). See "Fixing mistakes".
+A posted voucher cannot be changed. If it is wrong, the treasurer or the accountant uses **Reverse voucher** («عكس السند»), after the manager agrees. If the voucher is dated in an earlier month that is still open, type the voucher's own date in **Reversal date** («تاريخ العكس»). Then the mistake and its fix are in the same month. If that month is closed, only your manager decides. If Mezan fills in a different date by itself, stop and ask your manager. See "Fixing mistakes".
 
 ## How to record money a customer pays you (receipt voucher)
 
@@ -136,7 +136,7 @@ Use **Other expense** («مصروف آخر») for costs such as rent, repairs, e
 
    ![The Other expense card](../images/en/steps/expense-04.jpg)
 
-5. In **Amount \*** («المبلغ *»), type the money you paid, for example `150`. Then look at **Contra account \*** («الحساب المقابل *»). It shows **Choose…** («اختر…»). **Create and confirm** can already be clicked. Do not click it yet.
+5. In **Amount \*** («المبلغ *»), type the money you paid, for example `150`. Then look at **Contra account \*** («الحساب المقابل *»). It shows **Choose…** («اختر…»). **Create and confirm** may look pale, but it can already be clicked. Do not click it yet.
 
    ![Contra account shows Choose…](../images/en/steps/expense-05.jpg)
 
@@ -182,7 +182,7 @@ To check the journal entry (optional):
 
 The voucher takes the money out of the cash box and records it as a cost of the business.
 
-If the entry shows another account than the one you meant, tell your manager the same day. The manager reverses the voucher, and you record it again.
+If the entry shows another account than the one you meant, tell your manager the same day. After the manager agrees, reverse the voucher and record it again. See "Fixing mistakes".
 
 **If something goes wrong:**
 

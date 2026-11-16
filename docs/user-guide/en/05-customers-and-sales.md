@@ -19,7 +19,7 @@ In this chapter:
 
 ## Before you start
 
-- All sales screens are in the side column (on the left in English, on the right in Arabic), under **Selling & collecting** («البيع والتحصيل»).
+- All sales screens are in the side column, under **Selling & collecting** («البيع والتحصيل»).
 - Some screens sit in a menu at the top, for example **Daily work** («الشغل اليومي»). Click the menu name to open it.
 - If you cannot find a screen, click **All screens** («كل الشاشات») in the side column and type the screen's name.
 - To find a row in a long list, click the search box above the list. Type the number, or a few letters of the name. Then click the row.

@@ -1,0 +1,114 @@
+[
+ {
+  "n": 1,
+  "file": "tour-01.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the workspace column",
+  "target": "- list:",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "tour-02.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "click a workspace",
+  "target": "- button \"Finance & closing\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 3,
+  "file": "tour-03.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "its screens appear as tabs along the top",
+  "target": "- navigation \"Workspace screens — Finance & closing\":",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 4,
+  "file": "tour-04.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "a tab with an arrow opens a menu",
+  "target": "- menu \"Statements & reports\":",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 5,
+  "file": "tour-05.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "search button (or Ctrl+K / Cmd+K)",
+  "target": "- button \"Search and commands (CtrlK)\": Search",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 6,
+  "file": "tour-06.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "type what you want and press Enter",
+  "target": "- combobox \"Command palette\" [expanded]: Trial balance",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 7,
+  "file": "tour-07.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "language button",
+  "target": "- button \"Switch to Arabic\": ع",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 8,
+  "file": "tour-08.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "branch and warehouse you are working in",
+  "target": "- combobox \"Current branch\": All branches ¦ - combobox \"Current warehouse\": All warehouses",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 9,
+  "file": "tour-09.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "notifications (inbox)",
+  "target": "- button \"Inbox (21)\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 10,
+  "file": "tour-10.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the notifications page",
+  "target": "- heading \"Notifications\" [level=1]",
+  "url": "/workflow/notifications"
+ },
+ {
+  "n": 11,
+  "file": "tour-11.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "your name: opens your profile",
+  "target": "- button \"Mona Abdelrahman\"",
+  "url": "/workflow/notifications"
+ },
+ {
+  "n": 12,
+  "file": "tour-12.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "your profile page",
+  "target": "- heading \"منى عبد الرحمن\" [level=1]",
+  "url": "/setup/settings-profile"
+ },
+ {
+  "n": 13,
+  "file": "tour-13.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "every screen in one list",
+  "target": "- button \"All screens\"",
+  "url": "/setup/settings-profile"
+ },
+ {
+  "n": 14,
+  "file": "tour-14.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "sign out",
+  "target": "- button \"Sign out\"",
+  "url": "/setup/settings-profile"
+ }
+]

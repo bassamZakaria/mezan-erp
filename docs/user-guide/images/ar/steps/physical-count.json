@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "file": "physical-count-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Stock",
+  "target": "- button \"المخزون\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "physical-count-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Physical counts",
+  "target": "- button \"الجرد الفعلي\"",
+  "url": "/stock/inventory-hub"
+ },
+ {
+  "n": 3,
+  "file": "physical-count-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new count",
+  "target": "- button \"جرد جديد Ctrl N\"",
+  "url": "/stock/physical-counts"
+ },
+ {
+  "n": 4,
+  "file": "physical-count-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "pick the warehouse; Add starts the count and freezes today's system quantities",
+  "target": "- combobox \"المستودع *\": المستودع الرئيسي ¦ - button \"إضافة\"",
+  "url": "/stock/physical-counts/new"
+ },
+ {
+  "n": 5,
+  "file": "physical-count-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "type what you really counted on the shelf (it starts filled with the system quantity)",
+  "target": "- spinbutton \"الكمية المعدودة لصنف أرز أبيض 5 كجم (IT-0001)\": \"170\"",
+  "url": "/stock/physical-counts/e276cc34-1bec-449f-8cc7-81e762476a4f/count"
+ },
+ {
+  "n": 6,
+  "file": "physical-count-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "Save and continue later?",
+  "target": "- button \"حفظ ومتابعة لاحقاً\"",
+  "url": "/stock/physical-counts/e276cc34-1bec-449f-8cc7-81e762476a4f/count"
+ },
+ {
+  "n": 7,
+  "file": "physical-count-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "come back later: Continue count",
+  "target": "- menuitem \"متابعة الجرد\"",
+  "url": "/stock/physical-counts"
+ },
+ {
+  "n": 8,
+  "file": "physical-count-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "WARNING: the number you typed is gone - finish a count in one sitting",
+  "target": "- spinbutton \"الكمية المعدودة لصنف أرز أبيض 5 كجم (IT-0001)\": \"178.000000\"",
+  "url": "/stock/physical-counts/e276cc34-1bec-449f-8cc7-81e762476a4f/count"
+ },
+ {
+  "n": 9,
+  "file": "physical-count-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "Finish count saves the numbers (only when every row has one)",
+  "target": "- button \"إنهاء الجرد\"",
+  "url": "/stock/physical-counts/e276cc34-1bec-449f-8cc7-81e762476a4f/count"
+ }
+]

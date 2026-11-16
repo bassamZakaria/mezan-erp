@@ -36,7 +36,7 @@ English – Arabic. Words you will meet in Mezan, with what they mean in plain w
 | Cash flow | «التدفقات النقدية» | Where cash came from and where it went. |
 | General ledger | «دفتر الأستاذ العام» | All entries, grouped by account. |
 | Aging | «أعمار الديون» | Unpaid amounts grouped by how late they are. |
-| Cost centre | «مركز التكلفة» | A tag (department, branch, project) to see profit per part of the business. |
+| Cost centre | «مركز التكلفة» | A label for a department or activity, to see profit per part of the business. |
 | Fiscal period | «الفترة المالية» / «الفترة المحاسبية» | One month of the accounting year. |
 | Open period | «فترة مفتوحة» | A month that accepts entries. |
 | Closed period | «فترة مغلقة» | A month that refuses entries. A manager can reopen it. |
@@ -77,7 +77,7 @@ English – Arabic. Words you will meet in Mezan, with what they mean in plain w
 
 | English | Arabic | Meaning |
 |---|---|---|
-| Draft | «مسودة» | Saved, not in the books. You can still change or delete it. |
+| Draft | «مسودة» | Saved, not in the books. You can change or delete a draft you created. For other drafts, tell your manager. |
 | Confirmed | «مؤكد» / «مؤكدة» | In the books. |
 | Posted | «مرحل» | In the books. |
 | Reversed | «معكوس» | Cancelled by an opposite entry. |
@@ -93,11 +93,11 @@ English – Arabic. Words you will meet in Mezan, with what they mean in plain w
 
 | English | Arabic | Meaning |
 |---|---|---|
-| Workspace | «مساحة عمل» | A big area of Mezan, like Selling or Treasury, in the side column (on the left in English, on the right in Arabic). |
+| Workspace | «مساحة عمل» | A big area of Mezan, like Selling or Treasury, in the side column. |
 | Dashboard | «لوحة التحكم» | The first page after signing in: today's numbers. |
 | Inbox / Notifications | «صندوق الوارد» / «الإشعارات» | Messages from the system to you. |
 | Approvals | «الموافقات» | Documents waiting for someone to approve. |
 | Filter | «تصفية» | Show only some rows, for example one month or one customer. |
-| Export | «تصدير» | Save the list or report as a file (Excel, CSV, PDF). |
+| Export | «تصدير» | Save the list or report as a file (Excel or CSV). For PDF, use Print. |
 | Branch | «الفرع» | One location of your company. |
 | Warehouse | «المستودع» | A place where stock is kept. |

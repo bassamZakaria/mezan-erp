@@ -1,0 +1,130 @@
+[
+ {
+  "n": 1,
+  "file": "journal-01.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "journal-02.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open Journal entries",
+  "target": "- button \"Journal entries\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 3,
+  "file": "journal-03.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "new entry",
+  "target": "- button \"New entry\"",
+  "url": "/money/journals"
+ },
+ {
+  "n": 4,
+  "file": "journal-04.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "date (YYYY-MM-DD, today by default) and a description",
+  "target": "- textbox \"Entry date *\": ¦ - textbox \"Description *\":",
+  "url": "/money/journals/new"
+ },
+ {
+  "n": 5,
+  "file": "journal-05.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "line 1: the expense account, amount in Debit",
+  "target": "- combobox \"Account for line 1\": 5910 — Other Expenses ¦ - spinbutton \"Debit for line 1\": \"500\"",
+  "url": "/money/journals/new"
+ },
+ {
+  "n": 6,
+  "file": "journal-06.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "not balanced yet: the Post button stays grey",
+  "target": "- text: Out of balance ¦ - button \"Post entry\" [disabled]",
+  "url": "/money/journals/new"
+ },
+ {
+  "n": 7,
+  "file": "journal-07.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "line 2: the cash box, same amount in Credit: Balanced",
+  "target": "- combobox \"Account for line 2\": 1300-1 — Main Branch Cash Drawer ¦ - spinbutton \"Credit for line 2\": \"500\" ¦ - text: Balanced ✓",
+  "url": "/money/journals/new"
+ },
+ {
+  "n": 8,
+  "file": "journal-08.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "post the entry",
+  "target": "- button \"Post entry\"",
+  "url": "/money/journals/new"
+ },
+ {
+  "n": 9,
+  "file": "journal-09.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "it is in the list straight away, status Posted",
+  "target": "- row \"JE-001977 2026-11-16 Warehouse electricity bill Manual entry 500.00 EGP Posted Actions for JE-001977\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 10,
+  "file": "journal-10.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "to undo a posted entry: Reverse entry",
+  "target": "- button \"Reverse entry\"",
+  "url": "/money/journals/JE-001977"
+ },
+ {
+  "n": 11,
+  "file": "journal-11.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "pick the reversal date and confirm",
+  "target": "- textbox \"Reversal date\": 2026-11-16 ¦ - button \"Reverse entry\"",
+  "url": "/money/journals/JE-001977"
+ },
+ {
+  "n": 12,
+  "file": "journal-12.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the entry is now Reversed (a mirror entry was posted)",
+  "target": "- text: Reversed",
+  "url": "/money/journals/JE-001977"
+ },
+ {
+  "n": 13,
+  "file": "journal-13.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the original and its reversal",
+  "target": "- table:",
+  "url": "/money/journals"
+ },
+ {
+  "n": 14,
+  "file": "journal-14.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the Draft filter",
+  "target": "- tab \"Draft 5\"",
+  "url": "/money/journals"
+ },
+ {
+  "n": 15,
+  "file": "journal-15.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "a Draft entry: look for a Post button",
+  "target": "- heading \"Journal entry\" [level=1]",
+  "url": "/money/journals/JE-DEMO-CLOSE-ACCRUAL"
+ },
+ {
+  "n": 16,
+  "file": "journal-16.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "editing a draft only offers Save changes",
+  "target": "- button \"Save changes\"",
+  "url": "/money/journals/JE-DEMO-CLOSE-ACCRUAL/edit"
+ }
+]

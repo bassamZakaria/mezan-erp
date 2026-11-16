@@ -15,7 +15,7 @@ Do these steps in order. Most problems end at step 2 or 3.
 3. **Pick from the list.** In a box that shows a list (customer, supplier, item, account, cash box), choose the name from the list. Typing a name is not enough.
 4. **Check the date.** Is the year right? Is it in an open month? Many refusals come from a wrong date.
 5. **Press F5 to refresh the page.** Drafts you already saved stay safe. Anything you typed but did not save is lost, so write it down first.
-6. **Sign out and sign in again.** Click the door icon **Sign out** («تسجيل الخروج») at the bottom of the side column (on the left in English, on the right in Arabic). Then sign in again. See "Signing in".
+6. **Sign out and sign in again.** Click the door icon **Sign out** («تسجيل الخروج») at the bottom of the side column. Then sign in again. See "Signing in".
 7. **Ask your manager.** Give them the document number. Also give them a photo of the whole screen, with the red message on it. You can take the photo with your phone.
 
 Do not try the same action many times in a row. Do not delete or reverse anything to "make the message go away". See "Fixing mistakes".
@@ -59,7 +59,7 @@ Do not change anything yet. Check these first:
 
 - **The branch.** Look at the **Branch** («الفرع») box on the report and at **Current branch** at the bottom of the side column. A report for one branch shows less than the whole company.
 - **The dates.** Look at the date boxes at the top of the report, for example **As of** («حتى تاريخ»). Then click **Run report** («عرض التقرير») again.
-- **Drafts.** Reports and the dashboard count only **posted** documents. A draft does not change any number. Confirm the draft, or ask your manager.
+- **Drafts.** Reports and the dashboard count only **posted** documents. A draft does not change any number. Do not confirm it just to change the report. Tell your manager about it.
 - **The page is old.** After you link a payment to an invoice (allocation), the invoice may still show the old status. Press **F5** to refresh the page.
 
 If a number still looks wrong, write down the report name, the dates and the number. Tell your manager. See "Reports".

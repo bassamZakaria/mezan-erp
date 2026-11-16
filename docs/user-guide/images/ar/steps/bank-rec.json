@@ -1,0 +1,98 @@
+[
+ {
+  "n": 1,
+  "file": "bank-rec-01.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"المالية والإقفال\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "bank-rec-02.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open the Reconciliation & closing menu",
+  "target": "- button \"المطابقة والإقفال\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 3,
+  "file": "bank-rec-03.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "choose Bank reconciliation",
+  "target": "- menuitem \"تسوية كشوف البنك\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 4,
+  "file": "bank-rec-04.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "step 1 is always: import the bank's statement file",
+  "target": "- button \"استيراد كشف بنك\"",
+  "url": "/money/bank-reconciliation"
+ },
+ {
+  "n": 5,
+  "file": "bank-rec-05.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "pick the bank account, the file type, the file, the period and the two balances",
+  "target": "- dialog \"استيراد كشف بنك\":",
+  "url": "/money/bank-reconciliation"
+ },
+ {
+  "n": 6,
+  "file": "bank-rec-06.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "an imported statement: Open reconciliation",
+  "target": "- menuitem \"فتح التسوية\"",
+  "url": "/money/bank-reconciliation"
+ },
+ {
+  "n": 7,
+  "file": "bank-rec-07.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the difference must reach zero before you can finish",
+  "target": "- heading \"تسوية البنك الأهلي — جاري\" [level=2]",
+  "url": "/money/bank-reconciliation/BSTMT-DEMO-1"
+ },
+ {
+  "n": 8,
+  "file": "bank-rec-08.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "let the system suggest matches",
+  "target": "- button \"اقتراح المطابقات\"",
+  "url": "/money/bank-reconciliation/BSTMT-DEMO-1"
+ },
+ {
+  "n": 9,
+  "file": "bank-rec-09.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "lines still to review, and lines already matched",
+  "target": "- tablist:",
+  "url": "/money/bank-reconciliation/BSTMT-DEMO-1"
+ },
+ {
+  "n": 10,
+  "file": "bank-rec-10.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "check the suggested book entry; Accept if it is the same money",
+  "target": "- button \"قبول\"",
+  "url": "/money/bank-reconciliation/BSTMT-DEMO-1"
+ },
+ {
+  "n": 11,
+  "file": "bank-rec-11.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "it moved to Matched",
+  "target": "- tab \"مطابَقة (6)\"",
+  "url": "/money/bank-reconciliation/BSTMT-DEMO-1"
+ },
+ {
+  "n": 12,
+  "file": "bank-rec-12.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "when the difference is 0: Finish reconciliation (final, cannot be reopened)",
+  "target": "- button \"إنهاء التسوية\"",
+  "url": "/money/bank-reconciliation/BSTMT-DEMO-1"
+ }
+]

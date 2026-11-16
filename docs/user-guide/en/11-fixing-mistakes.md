@@ -28,7 +28,9 @@ In this chapter:
 
 **Watch the reversal date.** A reversal is dated today unless you change it. If the wrong document is dated in an earlier month, the mistake stays in that month and the fix lands in this month. So:
 
-- If the window has a **Reversal date** («تاريخ العكس») box and the earlier month is still open, type the wrong document's own date there.
+- If the window has a **Reversal date** («تاريخ العكس») box and the earlier month is still open, type the wrong document's own date there. The box has a calendar icon. Click it and choose the day. See "Computer basics", "Typing dates".
+- If Mezan says **The earliest open day is …** («أقرب يوم مفتوح هو …، ووُضع في حقل التاريخ.») and puts a date in the box by itself, stop. Click **Go back** («رجوع») and ask your manager.
+- Never use **Reverse entry** in the ⋮ menu of the journal entries list. It has no date box and always uses today. Open the entry and use the button there.
 - If the window has no date box (for example **Void invoice**), or the earlier month is closed, stop and ask your manager first.
 
 **On the Arabic screen, «إلغاء» has several meanings.** It can cancel a harmless draft (**Cancel draft** «إلغاء المسودة»). It can also void a confirmed invoice or return, which changes the books (**Void invoice** «إلغاء الفاتورة», **Void return** «إلغاء المرتجع»). Read the English name in this guide before you click.
@@ -39,7 +41,7 @@ Most fixes need a permission. If you do not see a button named here, your accoun
 
 | I made this mistake | Do this |
 |---|---|
-| A **draft** journal entry I wrote is wrong (its Source is **Manual entry** «قيد يدوي») | Open it. Click **Edit** («تعديل») or **Delete** («حذف»). See "A draft journal entry is wrong" below. |
+| A **draft** journal entry I made is wrong | Open it. Click **Edit** («تعديل») or **Delete** («حذف»). A draft someone else made: tell your manager. See "A draft journal entry is wrong" below. |
 | A **draft** sales invoice is wrong | Open it. Click **Cancel draft** («إلغاء المسودة»). Make a new one. See "A draft sales invoice is wrong" below. |
 | A **draft** cash voucher is wrong | In the list, on its row, click **⋮** → **Cancel voucher** («إلغاء السند»). Make a new one. |
 | A **draft** purchase invoice is wrong | Do not confirm it. Write its number and tell your manager. |
@@ -62,9 +64,9 @@ Most fixes need a permission. If you do not see a button named here, your accoun
 
 Who does this: the accountant.
 
-A draft is not in the books yet. You can change it or delete it.
+A draft is not in the books yet. You can change or delete a draft that you made yourself by mistake. A draft you did not make is not yours to change. Tell your manager.
 
-1. In the side column (on the left in English, on the right in Arabic), click **Finance & closing** («المالية والإقفال»).
+1. In the side column, click **Finance & closing** («المالية والإقفال»).
 2. At the top, click **Journal entries** («القيود المحاسبية»).
 3. Click **Draft** («مسودة») above the list.
 4. Click the draft's row.
@@ -75,7 +77,7 @@ A draft is not in the books yet. You can change it or delete it.
 
 A draft entry has no Post button. If it must go into the books, tell your manager.
 
-If the draft's Source is not **Manual entry** («قيد يدوي»), a template or the system made it. Do not edit or delete it. Tell your manager. See "Journal entries".
+If a template or the system made the draft, or someone else did, do not edit or delete it. Tell your manager. See "Journal entries".
 
 ## A draft sales invoice is wrong
 
@@ -92,6 +94,8 @@ Who does this: the person who made it.
 
 Who does this: the accountant, after the manager agrees.
 
+Open the entry itself. Do not use the ⋮ menu of the list: it always dates the reversal today.
+
 1. Open **Journal entries** («القيود المحاسبية»).
 2. In **Search by entry number…** («بحث برقم القيد...»), type the entry number.
 3. Click the row.
@@ -99,7 +103,7 @@ Who does this: the accountant, after the manager agrees.
 
    ![Reverse entry](../images/en/steps/journal-10.jpg)
 
-5. Check **Reversal date** («تاريخ العكس») in the window. It shows today. If the entry is dated in an earlier open month, change it to the entry's own date.
+5. Check **Reversal date** («تاريخ العكس») in the window. It shows today. If the entry is dated in an earlier open month, click the calendar icon and choose the entry's own date. If Mezan fills in a different date by itself, click **Go back** («رجوع») and ask your manager.
 6. Click **Reverse entry** («عكس القيد») in the window.
 
    ![Confirm the reversal](../images/en/steps/journal-11.jpg)
@@ -112,7 +116,7 @@ If Mezan says the entry **belongs to document …**, a document made it. Fix tha
 
 ## A confirmed voucher is wrong
 
-Who does this: the treasurer or the accountant, with the right permission.
+Who does this: the treasurer or the accountant, with the right permission, after the manager agrees.
 
 This covers receipts, payments, expenses and transfers made in **Cash vouchers** («السندات النقدية»).
 
@@ -121,7 +125,7 @@ This covers receipts, payments, expenses and transfers made in **Cash vouchers**
 3. Find the voucher. Click its row to open it.
 4. Click **Reverse voucher** («عكس السند»). A window opens: **Reverse this voucher?** («عكس هذا السند؟»).
 5. In **Reason for reversal** («سبب العكس»), type why. Example: `Wrong amount, should be 1500`.
-6. Check **Reversal date** («تاريخ العكس»). If the voucher is dated in this month, leave it empty to use today. If the voucher is dated in an earlier open month, type the voucher's own date.
+6. Check **Reversal date** («تاريخ العكس»). If the voucher is dated in this month, leave it empty to use today. If the voucher is dated in an earlier open month, click the calendar icon and choose the voucher's own date. If Mezan fills in a different date by itself, stop and ask your manager.
 7. Click **Reverse voucher** («عكس السند») in the window.
 8. Make a new, correct voucher. See "Cash, bank and cheques".
 
@@ -131,7 +135,7 @@ This covers receipts, payments, expenses and transfers made in **Cash vouchers**
 
 ## An expense went to the wrong account
 
-Who does this: the treasurer or the accountant.
+Who does this: the treasurer or the accountant, after the manager agrees.
 
 This happens with an **Other expense** («مصروف آخر») voucher when the **Contra account \*** («الحساب المقابل *») was wrong, or left on **Choose…** («اختر…»).
 
@@ -230,7 +234,7 @@ The bank returned the cheque unpaid. The customer owes that money again.
 
 **You should see:** the status **Bounced** («مرتد»). The bounce is dated today. The customer's balance goes back up. Any invoice the cheque paid is open again.
 
-**If the cheque was already marked Collected** («محصّل»): your manager does this. On its row, the manager clicks **⋮** → **Returned after collection** («ارتداد بعد التحصيل»), chooses the date and confirms. The money leaves the bank in the books.
+**If the cheque was already marked Collected** («محصل»): your manager does this. On its row, the manager clicks **⋮** → **Returned after collection** («ارتداد بعد التحصيل»), chooses the date and confirms. The money leaves the bank in the books.
 
 **If the customer gives you a new cheque:** tell your manager before you use **Replace cheque** («استبدال الشيك»). It does not let you type the new cheque's number or due date. Your manager may prefer to record the new cheque as a new incoming cheque.
 

@@ -16,7 +16,7 @@ In this chapter:
 
 ## Before you start
 
-- All purchasing screens are in the side column (on the left in English, on the right in Arabic), under **Buying & supply** («الشراء والتوريد»).
+- All purchasing screens are in the side column, under **Buying & supply** («الشراء والتوريد»).
 - Most screens sit in the **Daily work** («الشغل اليومي») menu at the top. Click the menu name to open it.
 - If you cannot find a screen, click **All screens** («كل الشاشات») in the side column and type the screen's name.
 - In the pictures, the red frame shows what to click. In some pictures the red number is not the same as your step number. Follow the step text and click what the red frame shows.
@@ -70,7 +70,7 @@ A new supplier with no opening balance does not change the books. An **opening b
 Some companies order first, receive the goods, and only then get the supplier's bill. They use two extra documents. If your company does not, skip to "How to record a supplier's invoice".
 
 - A **purchase order** («أمر شراء») is the order you send the supplier. It does not move stock or money.
-- A **goods receipt** («استلام بضاعة») records that the goods arrived. Stock goes up when you confirm it. Mezan records what you owe for the goods in account 2120 **Goods Received Not Invoiced** («بضاعة واردة لم تُفوتر»). The supplier's invoice later moves that amount to the supplier's account.
+- A **goods receipt** («إيصال استلام») records that the goods arrived. Stock goes up when you confirm it. Mezan records what you owe for the goods in account 2120 **Goods Received Not Invoiced** («بضاعة واردة لم تُفوتر»). The supplier's invoice later moves that amount to the supplier's account.
 
 The branch and warehouse come from the choices at the bottom of the side column. Check them before you start.
 
@@ -265,7 +265,7 @@ Who does this: the accountant, with the manager.
 
 **Landed costs** («التكاليف الإضافية») are extra costs of bringing goods in, such as freight, customs or clearance. Adding them to the goods gives the true stock cost.
 
-Your manager or a senior accountant records them at **Buying & supply** › **Landed costs** («التكاليف الإضافية»). The form asks for the **Linked invoice \*** («الفاتورة المرتبطة *»), the **Distribution method \*** («طريقة التوزيع *») and the **Cost lines** («بنود التكلفة»).
+Your manager or a senior accountant records them at **Buying & supply** › **Daily work** › **Landed costs** («التكاليف الإضافية»). The form asks for the **Linked invoice \*** («الفاتورة المرتبطة *»), the **Distribution method \*** («طريقة التوزيع *») and the **Cost lines** («بنود التكلفة»).
 
 ![The Landed costs screen](../images/en/screens/landed-costs.jpg)
 

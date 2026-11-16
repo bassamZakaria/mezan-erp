@@ -1,0 +1,218 @@
+[
+ {
+  "n": 1,
+  "file": "reports-01.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "reports-02.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open the Statements & reports menu",
+  "target": "- button \"Statements & reports\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 3,
+  "file": "reports-03.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "choose Trial balance",
+  "target": "- menuitem \"Trial balance\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 4,
+  "file": "reports-04.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the date filter: balances up to this date, and which branch",
+  "target": "- textbox \"As of\": 2026-11-16 ¦ - combobox \"Branch\": All branches",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 5,
+  "file": "reports-05.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "show the report",
+  "target": "- button \"Run report\"",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 6,
+  "file": "reports-06.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "total debit = total credit: the books balance",
+  "target": "- status: The books balance — total debit equals total credit",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 7,
+  "file": "reports-07.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "print or export to Excel/CSV",
+  "target": "- button \"Print\" ¦ - button \"Export CSV\" ¦ - button \"Export Excel\"",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 8,
+  "file": "reports-08.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "click an account name to see its ledger (every movement)",
+  "target": "- button \"صندوق نقدي الفرع الرئيسي\"",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 9,
+  "file": "reports-09.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "the account's totals and the documents behind them",
+  "target": "- dialog \"صندوق نقدي الفرع الرئيسي\":",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 10,
+  "file": "reports-10.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/money/trial-balance-report"
+ },
+ {
+  "n": 11,
+  "file": "reports-11.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open the Statements & reports menu",
+  "target": "- button \"Statements & reports\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 12,
+  "file": "reports-12.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "choose Financial reports",
+  "target": "- menuitem \"Financial reports\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 13,
+  "file": "reports-13.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "one screen, one tab per statement",
+  "target": "- tablist \"Financial statements\":",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 14,
+  "file": "reports-14.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "Income statement: pick the period (or a quick button like This year)",
+  "target": "- tab \"Income statement\" [selected] ¦ - textbox \"Period — from\": 2026-01-01 ¦ - textbox \"Period — to\": 2026-11-16 ¦ - button \"This year\"",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 15,
+  "file": "reports-15.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "revenue minus expenses = net profit",
+  "target": "- table:",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 16,
+  "file": "reports-16.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "Balance sheet: assets must equal liabilities + equity",
+  "target": "- tab \"Balance sheet\" [selected] ¦ - text: Assets = liabilities + equity",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 17,
+  "file": "reports-17.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "Account ledger: pick an account and a period, then Run report",
+  "target": "- tab \"Account ledger\" [selected] ¦ - combobox \"Account\": 1300-1 — صندوق نقدي الفرع الرئيسي ¦ - textbox \"Period — from\": 2026-01-01 ¦ - textbox \"Period — to\": 2026-11-16 ¦ - button \"Run report\"",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 18,
+  "file": "reports-18.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "every movement on that account with a running balance",
+  "target": "- table:",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 19,
+  "file": "reports-19.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"Selling & collecting\"",
+  "url": "/money/financial-reports"
+ },
+ {
+  "n": 20,
+  "file": "reports-20.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "open the Reports menu",
+  "target": "- button \"Reports\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 21,
+  "file": "reports-21.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "choose Customer receivables aging",
+  "target": "- menuitem \"Customer receivables aging\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 22,
+  "file": "reports-22.jpg",
+  "persona": "mona.abdelrahman",
+  "note": "how old each customer's unpaid balance is",
+  "target": "- textbox \"As of\": 2026-11-16 ¦ - table:",
+  "url": "/sell/report-aging-customers"
+ },
+ {
+  "n": 23,
+  "file": "reports-23.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"Selling & collecting\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 24,
+  "file": "reports-24.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Customers",
+  "target": "- button \"Customers\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 25,
+  "file": "reports-25.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the customer",
+  "target": "- row \"Sunrise Stationery C000002 01001234567 30 days Uncategorised 0.00 EGP -1,043.04 EGP Active Actions for Sunrise Stationery\":",
+  "url": "/sell/customers"
+ },
+ {
+  "n": 26,
+  "file": "reports-26.jpg",
+  "persona": "nadia.shafik",
+  "note": "the Statement tab",
+  "target": "- tab \"Statement\"",
+  "url": "/sell/customers"
+ },
+ {
+  "n": 27,
+  "file": "reports-27.jpg",
+  "persona": "nadia.shafik",
+  "note": "the customer statement: invoices, payments, returns, running balance",
+  "target": "- tabpanel:",
+  "url": "/sell/customers"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "file": "close-period-01.jpg",
+  "persona": "tarek.mansour",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "close-period-02.jpg",
+  "persona": "tarek.mansour",
+  "note": "open the Reconciliation & closing menu",
+  "target": "- button \"Reconciliation & closing\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 3,
+  "file": "close-period-03.jpg",
+  "persona": "tarek.mansour",
+  "note": "choose Fiscal periods",
+  "target": "- menuitem \"Fiscal periods\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 4,
+  "file": "close-period-04.jpg",
+  "persona": "tarek.mansour",
+  "note": "one row per month: Open, Closed or Locked",
+  "target": "- combobox \"Financial year\": \"2026\" ¦ - table:",
+  "url": "/money/fiscal-periods"
+ },
+ {
+  "n": 5,
+  "file": "close-period-05.jpg",
+  "persona": "tarek.mansour",
+  "note": "row menu of a closed month (February 2026): Lock",
+  "target": "- menuitem \"Lock\"",
+  "url": "/money/fiscal-periods"
+ },
+ {
+  "n": 6,
+  "file": "close-period-06.jpg",
+  "persona": "tarek.mansour",
+  "note": "locked at once, with no are-you-sure: this is permanent",
+  "target": "- text: Locked",
+  "url": "/money/fiscal-periods"
+ },
+ {
+  "n": 7,
+  "file": "close-period-07.jpg",
+  "persona": "tarek.mansour",
+  "note": "before closing a month, open the Close workspace",
+  "target": "- button \"Close workspace\"",
+  "url": "/money/fiscal-periods"
+ },
+ {
+  "n": 8,
+  "file": "close-period-08.jpg",
+  "persona": "tarek.mansour",
+  "note": "pick the month to close",
+  "target": "- combobox \"Fiscal period\": August 2026 — Open",
+  "url": "/money/period-close"
+ },
+ {
+  "n": 9,
+  "file": "close-period-09.jpg",
+  "persona": "tarek.mansour",
+  "note": "each red item says what still blocks closing, with a button to fix it",
+  "target": "- region \"Unposted documents\":",
+  "url": "/money/period-close"
+ },
+ {
+  "n": 10,
+  "file": "close-period-10.jpg",
+  "persona": "tarek.mansour",
+  "note": "Close period stays grey until every check is clear",
+  "target": "- button \"Close period\" [disabled]",
+  "url": "/money/period-close"
+ }
+]

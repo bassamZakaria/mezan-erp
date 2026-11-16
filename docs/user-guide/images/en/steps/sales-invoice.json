@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "file": "sales-invoice-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"Selling & collecting\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "sales-invoice-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the Daily work menu",
+  "target": "- button \"Daily work\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 3,
+  "file": "sales-invoice-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Sales invoices",
+  "target": "- menuitem \"Sales invoices\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 4,
+  "file": "sales-invoice-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "new invoice",
+  "target": "- button \"New invoice Ctrl N\"",
+  "url": "/sell/sales-invoices"
+ },
+ {
+  "n": 5,
+  "file": "sales-invoice-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "keep 'create new invoice' and continue",
+  "target": "- button \"Continue\"",
+  "url": "/sell/sales-invoices/new"
+ },
+ {
+  "n": 6,
+  "file": "sales-invoice-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "type part of the customer name",
+  "target": "- combobox \"Customer *\" [expanded]: Sunrise Stat",
+  "url": "/sell/sales-invoices/new"
+ },
+ {
+  "n": 7,
+  "file": "sales-invoice-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "type the item name, pick it from the list",
+  "target": "- combobox \"Item — line 1\" [expanded]: أرز مصري",
+  "url": "/sell/sales-invoices/new"
+ },
+ {
+  "n": 8,
+  "file": "sales-invoice-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "quantity, price (comes from the item) and VAT 14%",
+  "target": "- textbox \"Quantity for line 1\": \"3\" ¦ - textbox \"Price for line 1\": ¦ - combobox \"Tax rate\": ضريبة القيمة المضافة · 14%",
+  "url": "/sell/sales-invoices/new"
+ },
+ {
+  "n": 9,
+  "file": "sales-invoice-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "save as draft (nothing is posted yet)",
+  "target": "- button \"Save as draft\"",
+  "url": "/sell/sales-invoices/new"
+ },
+ {
+  "n": 10,
+  "file": "sales-invoice-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "the draft in the list",
+  "target": "- row \"Draft Sunrise Stationery · 2026-11-16 2026-12-16 129.11 EGP Draft Actions for f2466e34-a8cd-4573-89e2-8891f6225bb9\":",
+  "url": "/sell/sales-invoices"
+ },
+ {
+  "n": 11,
+  "file": "sales-invoice-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "open it and confirm",
+  "target": "- button \"Confirm invoice\"",
+  "url": "/sell/sales-invoices/f2466e34-a8cd-4573-89e2-8891f6225bb9"
+ },
+ {
+  "n": 12,
+  "file": "sales-invoice-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "it now has a number and status Confirmed",
+  "target": "- heading \"INV-000535\" [level=1] ¦ - text: Confirmed",
+  "url": "/sell/sales-invoices/f2466e34-a8cd-4573-89e2-8891f6225bb9"
+ },
+ {
+  "n": 13,
+  "file": "sales-invoice-13.jpg",
+  "persona": "nadia.shafik",
+  "note": "the accounting entry it posted",
+  "target": "- tab \"Journal entries\" [selected]",
+  "url": "/sell/sales-invoices/f2466e34-a8cd-4573-89e2-8891f6225bb9"
+ },
+ {
+  "n": 14,
+  "file": "sales-invoice-14.jpg",
+  "persona": "nadia.shafik",
+  "note": "print",
+  "target": "- button \"Print\"",
+  "url": "/sell/sales-invoices/f2466e34-a8cd-4573-89e2-8891f6225bb9"
+ },
+ {
+  "n": 15,
+  "file": "sales-invoice-15.jpg",
+  "persona": "nadia.shafik",
+  "note": "print preview: click Print again to send it to the printer",
+  "target": "- button \"Print\"",
+  "url": "/sell/sales-invoices/INV-000535/print"
+ }
+]

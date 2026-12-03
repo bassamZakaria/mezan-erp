@@ -82,3 +82,4 @@ id_ed25519*
 !.env.example
 !*.env.example
 !test-fixtures/upgrade-matrix/*.audit-chain.key
+docs/user-guide/dist/*.html

@@ -1,0 +1,74 @@
+[
+ {
+  "n": 1,
+  "file": "sales-return-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"البيع والتحصيل\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "sales-return-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the Daily work menu",
+  "target": "- button \"الشغل اليومي\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 3,
+  "file": "sales-return-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Sales returns",
+  "target": "- menuitem \"مرتجعات المبيعات\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 4,
+  "file": "sales-return-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "new return",
+  "target": "- button \"مرتجع جديد\"",
+  "url": "/sell/sales-returns"
+ },
+ {
+  "n": 5,
+  "file": "sales-return-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "pick the invoice the goods came from, and the warehouse they go back to",
+  "target": "- combobox \"فاتورة المصدر *\": INV-000534 — مكتبة الشروق للأدوات المكتبية ¦ - combobox \"المستودع *\": المستودع الرئيسي",
+  "url": "/sell/sales-returns/new"
+ },
+ {
+  "n": 6,
+  "file": "sales-return-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "why are they returned",
+  "target": "- combobox \"سبب الإرجاع *\": معيب",
+  "url": "/sell/sales-returns/new"
+ },
+ {
+  "n": 7,
+  "file": "sales-return-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "the invoice lines are filled in: set how many come back",
+  "target": "- combobox \"الصنف\": أرز مصري 1 كجم ¦ - spinbutton \"الكمية\": \"1\"",
+  "url": "/sell/sales-returns/new"
+ },
+ {
+  "n": 8,
+  "file": "sales-return-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "save and confirm",
+  "target": "- button \"حفظ وتأكيد\"",
+  "url": "/sell/sales-returns/new"
+ },
+ {
+  "n": 9,
+  "file": "sales-return-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "the return is in the list, status Confirmed",
+  "target": "- row \"SRT-000004 INV-000534 مكتبة الشروق للأدوات المكتبية معيب 43.04 ج.م 43.04 ج.م مؤكد بانتظار دفع المبلغ إجراءات SRT-000004\": ¦ - text: مؤكد",
+  "url": "/sell/sales-returns"
+ }
+]

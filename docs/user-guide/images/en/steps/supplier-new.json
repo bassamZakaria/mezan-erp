@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "file": "supplier-new-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Buying & supply",
+  "target": "- button \"Buying & supply\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "supplier-new-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Suppliers",
+  "target": "- button \"Suppliers\"",
+  "url": "/buy/purchases-hub"
+ },
+ {
+  "n": 3,
+  "file": "supplier-new-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "add supplier",
+  "target": "- button \"Add supplier\"",
+  "url": "/buy/vendors"
+ },
+ {
+  "n": 4,
+  "file": "supplier-new-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "type the supplier name",
+  "target": "- textbox \"Supplier name *\": Nile Paper Mill",
+  "url": "/buy/vendors"
+ },
+ {
+  "n": 5,
+  "file": "supplier-new-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "save",
+  "target": "- button \"Add supplier\"",
+  "url": "/buy/vendors"
+ },
+ {
+  "n": 6,
+  "file": "supplier-new-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "the new supplier is in the list",
+  "target": "- row \"Nile Paper Mill S000002 01112223334 30 days Uncategorised 0.00 EGP Active Actions for Nile Paper Mill\":",
+  "url": "/buy/vendors"
+ }
+]

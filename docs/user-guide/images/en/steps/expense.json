@@ -1,0 +1,170 @@
+[
+ {
+  "n": 1,
+  "file": "expense-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"Treasury\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "expense-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"Cash vouchers\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 3,
+  "file": "expense-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"New voucher\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 4,
+  "file": "expense-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Other expense",
+  "target": "- button \"Other expense An expense not tied to a supplier — rent paid, maintenance, utilities\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 5,
+  "file": "expense-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "WARNING: the contra account looks empty, yet Create and confirm is already active",
+  "target": "- combobox \"Contra account *\": Choose… ¦ - button \"Create and confirm\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 6,
+  "file": "expense-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "always open it and choose the expense account yourself",
+  "target": "- option \"5200 — Freight & Shipping Expense\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 7,
+  "file": "expense-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "amount and the chosen expense account",
+  "target": "- textbox \"Amount\": ¦ - combobox \"Contra account *\": 5200 — Freight & Shipping Expense",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 8,
+  "file": "expense-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "create and confirm",
+  "target": "- button \"Create and confirm\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 9,
+  "file": "expense-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "open it to check",
+  "target": "- row \"CV-001014 2026-11-16 Other expense No party Main Cash Drawer − 150.00 EGP Confirmed View CV-001014\":",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 10,
+  "file": "expense-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/treasury/treasury-vouchers/1df27732-4383-42d6-b6b9-b51dec7f6060"
+ },
+ {
+  "n": 11,
+  "file": "expense-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"Journal entries\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 12,
+  "file": "expense-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001014",
+  "target": "- row \"JE-001967 2026-11-16 Delivery charge Treasury CV-001014 150.00 EGP Posted Actions for JE-001967\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 13,
+  "file": "expense-13.jpg",
+  "persona": "nadia.shafik",
+  "note": "the expense account was debited, the cash box credited",
+  "target": "- table:",
+  "url": "/money/journals/JE-001967"
+ },
+ {
+  "n": 14,
+  "file": "expense-14.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"Treasury\"",
+  "url": "/money/journals/JE-001967"
+ },
+ {
+  "n": 15,
+  "file": "expense-15.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"Cash vouchers\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 16,
+  "file": "expense-16.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"New voucher\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 17,
+  "file": "expense-17.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Other expense",
+  "target": "- button \"Other expense An expense not tied to a supplier — rent paid, maintenance, utilities\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 18,
+  "file": "expense-18.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/treasury/treasury-vouchers/7f6137cc-c75e-4548-bcd4-b82f8e997e27"
+ },
+ {
+  "n": 19,
+  "file": "expense-19.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"Journal entries\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 20,
+  "file": "expense-20.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001015",
+  "target": "- row \"JE-001968 2026-11-16 Other expense Treasury CV-001015 1.00 EGP Posted Actions for JE-001968\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 21,
+  "file": "expense-21.jpg",
+  "persona": "nadia.shafik",
+  "note": "what happens if you skip the contra account",
+  "target": "- table:",
+  "url": "/money/journals/JE-001968"
+ }
+]

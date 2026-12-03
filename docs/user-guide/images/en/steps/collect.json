@@ -1,0 +1,178 @@
+[
+ {
+  "n": 1,
+  "file": "collect-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"Selling & collecting\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "collect-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the Daily work menu",
+  "target": "- button \"Daily work\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 3,
+  "file": "collect-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Sales invoices",
+  "target": "- menuitem \"Sales invoices\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 4,
+  "file": "collect-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "find invoice INV-000535 and open it",
+  "target": "- row \"INV-000535 Sunrise Stationery · 2026-11-16 2026-12-16 129.11 EGP Confirmed Collect Actions for INV-000535\":",
+  "url": "/sell/sales-invoices"
+ },
+ {
+  "n": 5,
+  "file": "collect-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "way 1: the invoice's Payments tab",
+  "target": "- tab \"Payments\"",
+  "url": "/sell/sales-invoices/INV-000535"
+ },
+ {
+  "n": 6,
+  "file": "collect-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "amount received and the cash box it went into",
+  "target": "- textbox \"Payment amount\": ¦ - combobox \"Received into\": الخزينة الرئيسية (CASH-001)",
+  "url": "/sell/sales-invoices/INV-000535"
+ },
+ {
+  "n": 7,
+  "file": "collect-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "record the payment",
+  "target": "- button \"Record payment\"",
+  "url": "/sell/sales-invoices/INV-000535"
+ },
+ {
+  "n": 8,
+  "file": "collect-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "status is now Part paid",
+  "target": "- text: Part paid",
+  "url": "/sell/sales-invoices/INV-000535"
+ },
+ {
+  "n": 9,
+  "file": "collect-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"Treasury\"",
+  "url": "/sell/sales-invoices/INV-000535"
+ },
+ {
+  "n": 10,
+  "file": "collect-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"Cash vouchers\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 11,
+  "file": "collect-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "way 2: a receipt voucher - new voucher",
+  "target": "- button \"New voucher\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 12,
+  "file": "collect-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Collect from customer",
+  "target": "- button \"Collect from customer Take a payment from a customer and allocate it across their invoices\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 13,
+  "file": "collect-13.jpg",
+  "persona": "nadia.shafik",
+  "note": "amount and customer",
+  "target": "- textbox \"Amount\": ¦ - combobox \"Search for a customer…\": Sunrise Stationery",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 14,
+  "file": "collect-14.jpg",
+  "persona": "nadia.shafik",
+  "note": "create and confirm",
+  "target": "- button \"Create and confirm\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 15,
+  "file": "collect-15.jpg",
+  "persona": "nadia.shafik",
+  "note": "the voucher is posted but not yet linked to an invoice; open it",
+  "target": "- row \"CV-001009 2026-11-16 Collect from customer Sunrise Stationery Main Cash Drawer + 79.11 EGP Confirmed View CV-001009\":",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 16,
+  "file": "collect-16.jpg",
+  "persona": "nadia.shafik",
+  "note": "pick the invoice, type the amount, allocate",
+  "target": "- combobox \"Invoice\": INV-000535 — 79.110000 outstanding ¦ - textbox \"Amount to allocate\": ¦ - button \"Allocate\"",
+  "url": "/treasury/treasury-vouchers/724bbbed-2e69-47b8-857e-0002a3f0b68f"
+ },
+ {
+  "n": 17,
+  "file": "collect-17.jpg",
+  "persona": "nadia.shafik",
+  "note": "the amount is now linked to the invoice",
+  "target": "- row \"INV-000535 79.11 EGP 79.11 EGP — 2026-11-16 Reverse allocation\":",
+  "url": "/treasury/treasury-vouchers/724bbbed-2e69-47b8-857e-0002a3f0b68f"
+ },
+ {
+  "n": 18,
+  "file": "collect-18.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"Selling & collecting\"",
+  "url": "/treasury/treasury-vouchers/724bbbed-2e69-47b8-857e-0002a3f0b68f"
+ },
+ {
+  "n": 19,
+  "file": "collect-19.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the Daily work menu",
+  "target": "- button \"Daily work\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 20,
+  "file": "collect-20.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Sales invoices",
+  "target": "- menuitem \"Sales invoices\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 21,
+  "file": "collect-21.jpg",
+  "persona": "nadia.shafik",
+  "note": "find invoice INV-000535 and open it",
+  "target": "- row \"INV-000535 Sunrise Stationery · 2026-11-16 2026-12-16 79.11 EGP 50.00 EGP Collected Part paid Collect Actions for INV-000535\":",
+  "url": "/sell/sales-invoices"
+ },
+ {
+  "n": 22,
+  "file": "collect-22.jpg",
+  "persona": "nadia.shafik",
+  "note": "the invoice is now Paid",
+  "target": "- text: Paid",
+  "url": "/sell/sales-invoices/INV-000535"
+ }
+]

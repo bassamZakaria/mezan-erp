@@ -1,0 +1,122 @@
+[
+ {
+  "n": 1,
+  "file": "pay-supplier-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"الخزينة\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "pay-supplier-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"السندات النقدية\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 3,
+  "file": "pay-supplier-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"سند جديد\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 4,
+  "file": "pay-supplier-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Pay supplier",
+  "target": "- button \"دفع لمورد صرف دفعة لمورد وتخصيصها على فواتيره\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 5,
+  "file": "pay-supplier-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "full invoice amount, the cash box or bank it leaves from, the supplier",
+  "target": "- textbox \"المبلغ\": ¦ - combobox \"حساب الخزينة *\": الخزينة الرئيسية (CASH-001) ¦ - combobox \"ابحث عن مورّد…\": مطبعة النيل للورق",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 6,
+  "file": "pay-supplier-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "withholding tax %: left empty, because the rate would be taken on the VAT too",
+  "target": "- spinbutton \"نسبة ضريبة الخصم %\": \"0\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 7,
+  "file": "pay-supplier-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "check what it will do",
+  "target": "- heading \"تأثيرات هذا السند\" [level=3]",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 8,
+  "file": "pay-supplier-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "create and confirm",
+  "target": "- button \"إنشاء وتأكيد\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 9,
+  "file": "pay-supplier-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the new voucher to link it to the invoice",
+  "target": "- row \"CV-001010 2026-11-16 دفع لمورد مطبعة النيل للورق الخزينة الرئيسية − 684.00 ج.م مؤكد عرض CV-001010\":",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 10,
+  "file": "pay-supplier-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "pick the purchase invoice and allocate",
+  "target": "- combobox \"الفاتورة\": PI-000318 — متبقٍ 684.000000 ¦ - textbox \"مبلغ التخصيص\": ¦ - button \"تخصيص\"",
+  "url": "/treasury/treasury-vouchers/58a6d7f3-99d5-49e5-81ed-ceb6e1c73340"
+ },
+ {
+  "n": 11,
+  "file": "pay-supplier-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "the payment is now linked to the invoice",
+  "target": "- row \"PI-000318 684.00 ج.م 684.00 ج.م — 2026-11-16 عكس التخصيص\":",
+  "url": "/treasury/treasury-vouchers/58a6d7f3-99d5-49e5-81ed-ceb6e1c73340"
+ },
+ {
+  "n": 12,
+  "file": "pay-supplier-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"المالية والإقفال\"",
+  "url": "/treasury/treasury-vouchers/58a6d7f3-99d5-49e5-81ed-ceb6e1c73340"
+ },
+ {
+  "n": 13,
+  "file": "pay-supplier-13.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"القيود المحاسبية\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 14,
+  "file": "pay-supplier-14.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001010",
+  "target": "- row \"JE-001963 2026-11-16 دفع لمورد الخزينة CV-001010 684.00 ج.م مرحل إجراءات JE-001963\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 15,
+  "file": "pay-supplier-15.jpg",
+  "persona": "nadia.shafik",
+  "note": "the entry: supplier debited, cash credited, the same amount",
+  "target": "- table:",
+  "url": "/money/journals/JE-001963"
+ }
+]

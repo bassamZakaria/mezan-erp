@@ -1,0 +1,907 @@
+{
+  "notifications": {
+    "path": "/workflow/notifications",
+    "group": "workflow",
+    "label": "صندوق الوارد"
+  },
+  "approvals": {
+    "path": "/workflow/approvals",
+    "group": "workflow",
+    "label": "الموافقات"
+  },
+  "sales-hub": {
+    "path": "/sell/sales-hub",
+    "group": "sell",
+    "label": "نظرة عامة"
+  },
+  "quotes": {
+    "path": "/sell/quotes",
+    "group": "sell",
+    "label": "عروض الأسعار"
+  },
+  "sales-invoices": {
+    "path": "/sell/sales-invoices",
+    "group": "sell",
+    "label": "فواتير المبيعات"
+  },
+  "sales-returns": {
+    "path": "/sell/sales-returns",
+    "group": "sell",
+    "label": "مرتجعات المبيعات"
+  },
+  "van-trips": {
+    "path": "/sell/van-trips",
+    "group": "sell",
+    "label": "رحلات المندوبين"
+  },
+  "collections": {
+    "path": "/sell/collections",
+    "group": "sell",
+    "label": "متابعة التحصيل"
+  },
+  "customers": {
+    "path": "/sell/customers",
+    "group": "sell",
+    "label": "العملاء"
+  },
+  "report-sales-by-period": {
+    "path": "/sell/report-sales-by-period",
+    "group": "sell",
+    "label": "المبيعات حسب الفترة"
+  },
+  "report-sales-by-item": {
+    "path": "/sell/report-sales-by-item",
+    "group": "sell",
+    "label": "المبيعات حسب الصنف"
+  },
+  "report-sales-by-customer": {
+    "path": "/sell/report-sales-by-customer",
+    "group": "sell",
+    "label": "المبيعات حسب العميل"
+  },
+  "report-sales-by-salesperson": {
+    "path": "/sell/report-sales-by-salesperson",
+    "group": "sell",
+    "label": "المبيعات حسب المندوب"
+  },
+  "report-sales-top-products": {
+    "path": "/sell/report-sales-top-products",
+    "group": "sell",
+    "label": "أفضل المنتجات"
+  },
+  "report-offers": {
+    "path": "/sell/report-offers",
+    "group": "sell",
+    "label": "تقرير العروض"
+  },
+  "report-van-sales": {
+    "path": "/sell/report-van-sales",
+    "group": "sell",
+    "label": "مبيعات المندوبين"
+  },
+  "report-aging-customers": {
+    "path": "/sell/report-aging-customers",
+    "group": "sell",
+    "label": "أعمار ديون العملاء"
+  },
+  "report-van-rep-daily": {
+    "path": "/sell/report-van-rep-daily",
+    "group": "sell",
+    "label": "أداء المندوبين اليومي"
+  },
+  "price-lists": {
+    "path": "/sell/price-lists",
+    "group": "sell",
+    "label": "قوائم الأسعار"
+  },
+  "promotions": {
+    "path": "/sell/promotions",
+    "group": "sell",
+    "label": "العروض"
+  },
+  "pricing-guard": {
+    "path": "/sell/pricing-guard",
+    "group": "sell",
+    "label": "الحد الأدنى للأسعار"
+  },
+  "pos-terminals": {
+    "path": "/pos/pos-terminals",
+    "group": "pos",
+    "label": "الأجهزة"
+  },
+  "pos-payment-methods": {
+    "path": "/pos/pos-payment-methods",
+    "group": "pos",
+    "label": "طرق الدفع"
+  },
+  "pos-settings": {
+    "path": "/pos/pos-settings",
+    "group": "pos",
+    "label": "إعدادات نقطة البيع"
+  },
+  "crm-hub": {
+    "path": "/crm/crm-hub",
+    "group": "crm",
+    "label": "نظرة عامة"
+  },
+  "crm-activities": {
+    "path": "/crm/crm-activities",
+    "group": "crm",
+    "label": "الأنشطة"
+  },
+  "leads": {
+    "path": "/crm/leads",
+    "group": "crm",
+    "label": "العملاء المحتملون"
+  },
+  "opportunities": {
+    "path": "/crm/opportunities",
+    "group": "crm",
+    "label": "الفرص"
+  },
+  "pipeline": {
+    "path": "/crm/pipeline",
+    "group": "crm",
+    "label": "خط المبيعات"
+  },
+  "pipeline-stages": {
+    "path": "/crm/pipeline-stages",
+    "group": "crm",
+    "label": "مراحل خط المبيعات"
+  },
+  "crm-forecast": {
+    "path": "/crm/crm-forecast",
+    "group": "crm",
+    "label": "توقع المبيعات"
+  },
+  "sales-funnel": {
+    "path": "/crm/sales-funnel",
+    "group": "crm",
+    "label": "قمع المبيعات"
+  },
+  "sales-funnel-aging": {
+    "path": "/crm/sales-funnel-aging",
+    "group": "crm",
+    "label": "أعمار مراحل المبيعات"
+  },
+  "rep-leaderboard": {
+    "path": "/crm/rep-leaderboard",
+    "group": "crm",
+    "label": "لوحة أداء المندوبين"
+  },
+  "installment-plans": {
+    "path": "/installments/installment-plans",
+    "group": "installments",
+    "label": "خطط الأقساط"
+  },
+  "installment-follow-ups": {
+    "path": "/installments/installment-follow-ups",
+    "group": "installments",
+    "label": "متابعة التحصيل"
+  },
+  "report-installments-overview": {
+    "path": "/installments/report-installments-overview",
+    "group": "installments",
+    "label": "نظرة عامة على الأقساط"
+  },
+  "report-installments-overdue": {
+    "path": "/installments/report-installments-overdue",
+    "group": "installments",
+    "label": "الأقساط المتأخرة"
+  },
+  "purchases-hub": {
+    "path": "/buy/purchases-hub",
+    "group": "buy",
+    "label": "نظرة عامة"
+  },
+  "rfqs": {
+    "path": "/buy/rfqs",
+    "group": "buy",
+    "label": "طلبات عروض الأسعار"
+  },
+  "purchase-orders": {
+    "path": "/buy/purchase-orders",
+    "group": "buy",
+    "label": "أوامر الشراء"
+  },
+  "goods-receipts": {
+    "path": "/buy/goods-receipts",
+    "group": "buy",
+    "label": "استلام البضائع"
+  },
+  "purchase-invoices": {
+    "path": "/buy/purchase-invoices",
+    "group": "buy",
+    "label": "فواتير المشتريات"
+  },
+  "purchase-returns": {
+    "path": "/buy/purchase-returns",
+    "group": "buy",
+    "label": "مرتجعات المشتريات"
+  },
+  "landed-costs": {
+    "path": "/buy/landed-costs",
+    "group": "buy",
+    "label": "التكاليف الإضافية"
+  },
+  "vendors": {
+    "path": "/buy/vendors",
+    "group": "buy",
+    "label": "الموردون"
+  },
+  "report-purchases-by-period": {
+    "path": "/buy/report-purchases-by-period",
+    "group": "buy",
+    "label": "المشتريات حسب الفترة"
+  },
+  "report-purchases-by-supplier": {
+    "path": "/buy/report-purchases-by-supplier",
+    "group": "buy",
+    "label": "المشتريات حسب المورد"
+  },
+  "report-purchases-by-item": {
+    "path": "/buy/report-purchases-by-item",
+    "group": "buy",
+    "label": "المشتريات حسب الصنف"
+  },
+  "report-aging-suppliers": {
+    "path": "/buy/report-aging-suppliers",
+    "group": "buy",
+    "label": "أعمار ديون الموردين"
+  },
+  "items-hub": {
+    "path": "/items/items-hub",
+    "group": "items",
+    "label": "نظرة عامة"
+  },
+  "items": {
+    "path": "/items/items",
+    "group": "items",
+    "label": "الأصناف"
+  },
+  "product-templates": {
+    "path": "/items/product-templates",
+    "group": "items",
+    "label": "قوالب المنتجات"
+  },
+  "configurable-products": {
+    "path": "/items/configurable-products",
+    "group": "items",
+    "label": "منتجات قابلة للتهيئة"
+  },
+  "item-specifications": {
+    "path": "/items/item-specifications",
+    "group": "items",
+    "label": "المواصفات"
+  },
+  "boms": {
+    "path": "/items/boms",
+    "group": "items",
+    "label": "قوائم المواد"
+  },
+  "inventory-hub": {
+    "path": "/stock/inventory-hub",
+    "group": "stock",
+    "label": "نظرة عامة"
+  },
+  "stock-balance": {
+    "path": "/stock/stock-balance",
+    "group": "stock",
+    "label": "أرصدة المخزون"
+  },
+  "stock-transfers": {
+    "path": "/stock/stock-transfers",
+    "group": "stock",
+    "label": "تحويلات المخزون"
+  },
+  "stock-adjustments": {
+    "path": "/stock/stock-adjustments",
+    "group": "stock",
+    "label": "تسويات المخزون"
+  },
+  "physical-counts": {
+    "path": "/stock/physical-counts",
+    "group": "stock",
+    "label": "الجرد الفعلي"
+  },
+  "writedown-runs": {
+    "path": "/stock/writedown-runs",
+    "group": "stock",
+    "label": "هبوط قيمة المخزون"
+  },
+  "count-mode": {
+    "path": "/stock/count-mode",
+    "group": "stock",
+    "label": "الجرد بالباركود"
+  },
+  "count-review": {
+    "path": "/stock/count-review",
+    "group": "stock",
+    "label": "مراجعة الجرد بالباركود"
+  },
+  "inventory-batches": {
+    "path": "/stock/inventory-batches",
+    "group": "stock",
+    "label": "التشغيلات والصلاحية"
+  },
+  "reorder": {
+    "path": "/stock/reorder",
+    "group": "stock",
+    "label": "إعادة الطلب"
+  },
+  "report-inventory-stock-levels": {
+    "path": "/stock/report-inventory-stock-levels",
+    "group": "stock",
+    "label": "مستويات المخزون"
+  },
+  "report-inventory-goods-in-transit": {
+    "path": "/stock/report-inventory-goods-in-transit",
+    "group": "stock",
+    "label": "بضاعة قيد التحويل"
+  },
+  "report-inventory-movement": {
+    "path": "/stock/report-inventory-movement",
+    "group": "stock",
+    "label": "حركة المخزون"
+  },
+  "report-inventory-ledger": {
+    "path": "/stock/report-inventory-ledger",
+    "group": "stock",
+    "label": "سجل المخزون"
+  },
+  "report-inventory-valuation": {
+    "path": "/stock/report-inventory-valuation",
+    "group": "stock",
+    "label": "تقييم المخزون"
+  },
+  "report-inventory-aging": {
+    "path": "/stock/report-inventory-aging",
+    "group": "stock",
+    "label": "أعمار المخزون"
+  },
+  "report-inventory-expiring": {
+    "path": "/stock/report-inventory-expiring",
+    "group": "stock",
+    "label": "أصناف قاربت على الانتهاء"
+  },
+  "report-inventory-slow-moving": {
+    "path": "/stock/report-inventory-slow-moving",
+    "group": "stock",
+    "label": "أصناف بطيئة الحركة"
+  },
+  "report-inventory-drift": {
+    "path": "/stock/report-inventory-drift",
+    "group": "stock",
+    "label": "انحراف تقييم المخزون"
+  },
+  "manufacturing-hub": {
+    "path": "/manufacturing/manufacturing-hub",
+    "group": "manufacturing",
+    "label": "نظرة عامة"
+  },
+  "work-orders": {
+    "path": "/manufacturing/work-orders",
+    "group": "manufacturing",
+    "label": "أوامر التصنيع"
+  },
+  "production-dashboard": {
+    "path": "/manufacturing/production-dashboard",
+    "group": "manufacturing",
+    "label": "لوحة الإنتاج"
+  },
+  "custom-manufacturing": {
+    "path": "/manufacturing/custom-manufacturing",
+    "group": "manufacturing",
+    "label": "التصنيع المخصص"
+  },
+  "report-make-vs-buy": {
+    "path": "/manufacturing/report-make-vs-buy",
+    "group": "manufacturing",
+    "label": "التصنيع أم الشراء"
+  },
+  "treasury-hub": {
+    "path": "/treasury/treasury-hub",
+    "group": "treasury",
+    "label": "نظرة عامة"
+  },
+  "treasury-vouchers": {
+    "path": "/treasury/treasury-vouchers",
+    "group": "treasury",
+    "label": "السندات النقدية"
+  },
+  "cheques": {
+    "path": "/treasury/cheques",
+    "group": "treasury",
+    "label": "سجل الشيكات"
+  },
+  "treasury-accounts": {
+    "path": "/treasury/treasury-accounts",
+    "group": "treasury",
+    "label": "حسابات الخزينة"
+  },
+  "cash-forecast": {
+    "path": "/treasury/cash-forecast",
+    "group": "treasury",
+    "label": "توقع السيولة"
+  },
+  "accounting-hub": {
+    "path": "/money/accounting-hub",
+    "group": "money",
+    "label": "نظرة عامة"
+  },
+  "journals": {
+    "path": "/money/journals",
+    "group": "money",
+    "label": "القيود المحاسبية"
+  },
+  "recurring-journals": {
+    "path": "/money/recurring-journals",
+    "group": "money",
+    "label": "القيود المتكررة"
+  },
+  "fiscal-periods": {
+    "path": "/money/fiscal-periods",
+    "group": "money",
+    "label": "الفترات المالية"
+  },
+  "reconciliation": {
+    "path": "/money/reconciliation",
+    "group": "money",
+    "label": "مطابقة الأرصدة"
+  },
+  "bank-reconciliation": {
+    "path": "/money/bank-reconciliation",
+    "group": "money",
+    "label": "تسوية كشوف البنك"
+  },
+  "revaluation": {
+    "path": "/money/revaluation",
+    "group": "money",
+    "label": "إعادة تقييم العملات الأجنبية"
+  },
+  "eta": {
+    "path": "/money/eta",
+    "group": "money",
+    "label": "الفاتورة الإلكترونية"
+  },
+  "period-close": {
+    "path": "/money/period-close",
+    "group": "money",
+    "label": "مساحة الإقفال"
+  },
+  "coa": {
+    "path": "/money/coa",
+    "group": "money",
+    "label": "دليل الحسابات"
+  },
+  "cost-centers": {
+    "path": "/money/cost-centers",
+    "group": "money",
+    "label": "مراكز التكلفة"
+  },
+  "taxes": {
+    "path": "/money/taxes",
+    "group": "money",
+    "label": "الضرائب"
+  },
+  "tax-simplified-regime": {
+    "path": "/money/tax-simplified-regime",
+    "group": "money",
+    "label": "النظام الضريبي المبسط"
+  },
+  "exchange-rates": {
+    "path": "/money/exchange-rates",
+    "group": "money",
+    "label": "أسعار الصرف"
+  },
+  "trial-balance-report": {
+    "path": "/money/trial-balance-report",
+    "group": "money",
+    "label": "ميزان المراجعة"
+  },
+  "financial-reports": {
+    "path": "/money/financial-reports",
+    "group": "money",
+    "label": "التقارير المالية"
+  },
+  "cost-center-pl": {
+    "path": "/money/cost-center-pl",
+    "group": "money",
+    "label": "أرباح مراكز التكلفة"
+  },
+  "report-simplified-regime-comparison": {
+    "path": "/money/report-simplified-regime-comparison",
+    "group": "money",
+    "label": "مقارنة النظام المبسط بالعادي"
+  },
+  "report-returns-fx-face-value": {
+    "path": "/money/report-returns-fx-face-value",
+    "group": "money",
+    "label": "مرتجعات أجنبية بالقيمة الاسمية"
+  },
+  "glance": {
+    "path": "/money/glance",
+    "group": "money",
+    "label": "نظرة سريعة"
+  },
+  "owner-digest": {
+    "path": "/money/owner-digest",
+    "group": "money",
+    "label": "ملخص المالك"
+  },
+  "hr-dashboard": {
+    "path": "/people/hr-dashboard",
+    "group": "people",
+    "label": "نظرة عامة"
+  },
+  "employees": {
+    "path": "/people/employees",
+    "group": "people",
+    "label": "الموظفون"
+  },
+  "departments": {
+    "path": "/people/departments",
+    "group": "people",
+    "label": "الأقسام"
+  },
+  "job-titles": {
+    "path": "/people/job-titles",
+    "group": "people",
+    "label": "المسميات الوظيفية"
+  },
+  "contracts": {
+    "path": "/people/contracts",
+    "group": "people",
+    "label": "العقود"
+  },
+  "my-attendance": {
+    "path": "/people/my-attendance",
+    "group": "people",
+    "label": "حضوري"
+  },
+  "my-leave": {
+    "path": "/people/my-leave",
+    "group": "people",
+    "label": "إجازاتي"
+  },
+  "my-payslips": {
+    "path": "/people/my-payslips",
+    "group": "people",
+    "label": "كشوف رواتبي"
+  },
+  "my-advances": {
+    "path": "/people/my-advances",
+    "group": "people",
+    "label": "سلفي"
+  },
+  "attendance": {
+    "path": "/people/attendance",
+    "group": "people",
+    "label": "الحضور والانصراف"
+  },
+  "holidays": {
+    "path": "/people/holidays",
+    "group": "people",
+    "label": "الإجازات الرسمية"
+  },
+  "leave-requests": {
+    "path": "/people/leave-requests",
+    "group": "people",
+    "label": "طلبات الإجازات"
+  },
+  "leave-balances": {
+    "path": "/people/leave-balances",
+    "group": "people",
+    "label": "أرصدة الإجازات"
+  },
+  "leave-accrual-batches": {
+    "path": "/people/leave-accrual-batches",
+    "group": "people",
+    "label": "استحقاقات الإجازات"
+  },
+  "payroll": {
+    "path": "/people/payroll",
+    "group": "people",
+    "label": "الرواتب"
+  },
+  "advances": {
+    "path": "/people/advances",
+    "group": "people",
+    "label": "سلف الموظفين"
+  },
+  "leave-policies": {
+    "path": "/people/leave-policies",
+    "group": "people",
+    "label": "سياسات الإجازات"
+  },
+  "payroll-components": {
+    "path": "/people/payroll-components",
+    "group": "people",
+    "label": "مكوّنات الرواتب"
+  },
+  "garnishments": {
+    "path": "/people/garnishments",
+    "group": "people",
+    "label": "الحجز على الأجر"
+  },
+  "payroll-statutory": {
+    "path": "/people/payroll-statutory",
+    "group": "people",
+    "label": "الجداول القانونية"
+  },
+  "report-payroll-register": {
+    "path": "/people/report-payroll-register",
+    "group": "people",
+    "label": "سجل الرواتب"
+  },
+  "report-social-insurance": {
+    "path": "/people/report-social-insurance",
+    "group": "people",
+    "label": "أساس نموذج التأمينات"
+  },
+  "report-salary-tax": {
+    "path": "/people/report-salary-tax",
+    "group": "people",
+    "label": "أساس نموذج 4 الضريبي"
+  },
+  "report-attendance-summary": {
+    "path": "/people/report-attendance-summary",
+    "group": "people",
+    "label": "ملخص الحضور"
+  },
+  "report-leave-liability": {
+    "path": "/people/report-leave-liability",
+    "group": "people",
+    "label": "التزام رصيد الإجازات"
+  },
+  "report-headcount-movement": {
+    "path": "/people/report-headcount-movement",
+    "group": "people",
+    "label": "حركة العمالة"
+  },
+  "assets-hub": {
+    "path": "/assets/assets-hub",
+    "group": "assets",
+    "label": "نظرة عامة"
+  },
+  "asset-register": {
+    "path": "/assets/asset-register",
+    "group": "assets",
+    "label": "سجل الأصول"
+  },
+  "depreciation-runs": {
+    "path": "/assets/depreciation-runs",
+    "group": "assets",
+    "label": "الإهلاك"
+  },
+  "asset-categories": {
+    "path": "/assets/asset-categories",
+    "group": "assets",
+    "label": "تصنيفات الأصول"
+  },
+  "projects": {
+    "path": "/contracting/projects",
+    "group": "contracting",
+    "label": "المقاولات"
+  },
+  "contracting-contracts": {
+    "path": "/contracting/contracting-contracts",
+    "group": "contracting",
+    "label": "العقود"
+  },
+  "variation-orders": {
+    "path": "/contracting/variation-orders",
+    "group": "contracting",
+    "label": "أوامر التغيير"
+  },
+  "certificates": {
+    "path": "/contracting/certificates",
+    "group": "contracting",
+    "label": "المستخلصات"
+  },
+  "internal-certificate": {
+    "path": "/contracting/internal-certificate",
+    "group": "contracting",
+    "label": "مستخلص تنفيذي"
+  },
+  "subcontracts": {
+    "path": "/contracting/subcontracts",
+    "group": "contracting",
+    "label": "مقاولو الباطن"
+  },
+  "subcontract-certificates": {
+    "path": "/contracting/subcontract-certificates",
+    "group": "contracting",
+    "label": "مستخلصات الباطن"
+  },
+  "guarantees": {
+    "path": "/contracting/guarantees",
+    "group": "contracting",
+    "label": "خطابات الضمان"
+  },
+  "revenue-recognition": {
+    "path": "/contracting/revenue-recognition",
+    "group": "contracting",
+    "label": "الاعتراف بالإيراد"
+  },
+  "site-issues": {
+    "path": "/contracting/site-issues",
+    "group": "contracting",
+    "label": "أذونات الصرف والاستلام"
+  },
+  "material-consumption": {
+    "path": "/contracting/material-consumption",
+    "group": "contracting",
+    "label": "استهلاك المواد"
+  },
+  "custody-register": {
+    "path": "/contracting/custody-register",
+    "group": "contracting",
+    "label": "عهدة المواد"
+  },
+  "equipment-logs": {
+    "path": "/contracting/equipment-logs",
+    "group": "contracting",
+    "label": "تشغيل المعدات"
+  },
+  "retention": {
+    "path": "/contracting/retention",
+    "group": "contracting",
+    "label": "المحتجزات"
+  },
+  "contracting-reports": {
+    "path": "/contracting/contracting-reports",
+    "group": "contracting",
+    "label": "تقارير المقاولات"
+  },
+  "settings-general": {
+    "path": "/setup/settings-general",
+    "group": "setup",
+    "label": "عام"
+  },
+  "settings-billing": {
+    "path": "/setup/settings-billing",
+    "group": "setup",
+    "label": "الباقة والاستخدام"
+  },
+  "settings-profile": {
+    "path": "/setup/settings-profile",
+    "group": "setup",
+    "label": "الملف الشخصي"
+  },
+  "settings-branches": {
+    "path": "/setup/settings-branches",
+    "group": "setup",
+    "label": "الفروع"
+  },
+  "settings-warehouses": {
+    "path": "/setup/settings-warehouses",
+    "group": "setup",
+    "label": "المستودعات"
+  },
+  "settings-sequences": {
+    "path": "/setup/settings-sequences",
+    "group": "setup",
+    "label": "تسلسلات الترقيم"
+  },
+  "settings-print": {
+    "path": "/setup/settings-print",
+    "group": "setup",
+    "label": "قوالب الطباعة"
+  },
+  "settings-barcode": {
+    "path": "/setup/settings-barcode",
+    "group": "setup",
+    "label": "إعدادات الباركود"
+  },
+  "settings-data-migration": {
+    "path": "/setup/settings-data-migration",
+    "group": "setup",
+    "label": "نقل البيانات"
+  },
+  "settings-shifts": {
+    "path": "/setup/settings-shifts",
+    "group": "setup",
+    "label": "الورديات"
+  },
+  "users": {
+    "path": "/setup/users",
+    "group": "setup",
+    "label": "المستخدمون"
+  },
+  "roles": {
+    "path": "/setup/roles",
+    "group": "setup",
+    "label": "الأدوار والصلاحيات"
+  },
+  "settings-workflow": {
+    "path": "/setup/settings-workflow",
+    "group": "setup",
+    "label": "إعدادات الموافقات"
+  },
+  "notification-rules": {
+    "path": "/setup/notification-rules",
+    "group": "setup",
+    "label": "قواعد الإشعارات"
+  },
+  "audit": {
+    "path": "/setup/audit",
+    "group": "setup",
+    "label": "سجل المراجعة"
+  },
+  "devices": {
+    "path": "/setup/devices",
+    "group": "setup",
+    "label": "الأجهزة المتصلة"
+  },
+  "settings-backup": {
+    "path": "/setup/settings-backup",
+    "group": "setup",
+    "label": "النسخ الاحتياطي والاستعادة"
+  },
+  "status": {
+    "path": "/setup/status",
+    "group": "setup",
+    "label": "حالة النظام"
+  },
+  "user-provisioning": {
+    "path": "/setup/user-provisioning",
+    "group": "setup",
+    "label": "تجهيز المستخدمين"
+  },
+  "integrations": {
+    "path": "/setup/integrations",
+    "group": "setup",
+    "label": "التكامل وواجهة البرمجة"
+  },
+  "report-security-exceptions": {
+    "path": "/setup/report-security-exceptions",
+    "group": "setup",
+    "label": "الاستثناءات الأمنية"
+  },
+  "report-post-posting-changes": {
+    "path": "/setup/report-post-posting-changes",
+    "group": "setup",
+    "label": "التعديلات بعد الترحيل"
+  },
+  "report-after-hours": {
+    "path": "/setup/report-after-hours",
+    "group": "setup",
+    "label": "نشاط خارج أوقات العمل"
+  },
+  "report-new-accounts": {
+    "path": "/setup/report-new-accounts",
+    "group": "setup",
+    "label": "حسابات أُنشئت حديثاً"
+  },
+  "report-sod-conflicts": {
+    "path": "/setup/report-sod-conflicts",
+    "group": "setup",
+    "label": "تعارض الفصل بين المهام"
+  },
+  "evidence-pack": {
+    "path": "/setup/evidence-pack",
+    "group": "setup",
+    "label": "حزمة أدلة المراجعة"
+  },
+  "sequence-gaps": {
+    "path": "/setup/sequence-gaps",
+    "group": "setup",
+    "label": "فجوات الترقيم"
+  },
+  "labels": {
+    "path": "/items/labels",
+    "group": "items",
+    "label": "طباعة الملصقات"
+  },
+  "role-editor": {
+    "path": "/role-editor",
+    "group": null,
+    "label": null
+  },
+  "dashboard": {
+    "path": "/dashboard",
+    "group": null,
+    "label": "لوحة التحكم"
+  }
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "n": 1,
+  "file": "purchase-invoice-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Buying & supply",
+  "target": "- button \"Buying & supply\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "purchase-invoice-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open the Daily work menu",
+  "target": "- button \"Daily work\"",
+  "url": "/buy/purchases-hub"
+ },
+ {
+  "n": 3,
+  "file": "purchase-invoice-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Purchase invoices",
+  "target": "- menuitem \"Purchase invoices\"",
+  "url": "/buy/purchases-hub"
+ },
+ {
+  "n": 4,
+  "file": "purchase-invoice-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "new purchase invoice",
+  "target": "- button \"New purchase invoice\"",
+  "url": "/buy/purchase-invoices"
+ },
+ {
+  "n": 5,
+  "file": "purchase-invoice-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "type it in by hand, continue",
+  "target": "- button \"Create a new invoice Enter the invoice lines by hand\" [pressed] ¦ - button \"Continue\"",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 6,
+  "file": "purchase-invoice-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "pick the supplier",
+  "target": "- combobox \"Supplier *\": Nile Paper Mill",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 7,
+  "file": "purchase-invoice-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "a stock line: item, quantity, unit cost, VAT 14%",
+  "target": "- radio \"Stock\" [checked] ¦ - combobox \"Item\": أرز مصري 1 كجم ¦ - textbox \"Quantity\": ¦ - textbox \"Cost\": ¦ - combobox \"Tax rate\": ضريبة القيمة المضافة · 14%",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 8,
+  "file": "purchase-invoice-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "the number printed on the supplier's paper invoice",
+  "target": "- textbox \"Supplier's invoice number\": F-1188",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 9,
+  "file": "purchase-invoice-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "save draft",
+  "target": "- button \"Save draft\"",
+  "url": "/buy/purchase-invoices/new"
+ },
+ {
+  "n": 10,
+  "file": "purchase-invoice-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "the draft is in the list: open it",
+  "target": "- row \"PI-000319 Nile Paper Mill 16/11/2026 684.00 EGP — Draft نادية شفيق Actions for invoice PI-000319\":",
+  "url": "/buy/purchase-invoices"
+ },
+ {
+  "n": 11,
+  "file": "purchase-invoice-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "confirm the invoice",
+  "target": "- button \"Confirm invoice\"",
+  "url": "/buy/purchase-invoices/PI-000319"
+ },
+ {
+  "n": 12,
+  "file": "purchase-invoice-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "status Confirmed: stock went up and you now owe the supplier",
+  "target": "- heading \"Purchase invoice PI-000319\" [level=1] ¦ - text: Confirmed",
+  "url": "/buy/purchase-invoices/PI-000319"
+ }
+]

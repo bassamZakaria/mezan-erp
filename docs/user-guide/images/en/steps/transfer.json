@@ -1,0 +1,90 @@
+[
+ {
+  "n": 1,
+  "file": "transfer-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"Treasury\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "transfer-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"Cash vouchers\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 3,
+  "file": "transfer-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"New voucher\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 4,
+  "file": "transfer-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Transfer between treasuries",
+  "target": "- button \"Transfer between treasuries Move money between two of the company's own treasuries\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 5,
+  "file": "transfer-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "amount, from the cash box, to the bank",
+  "target": "- textbox \"Amount\": ¦ - combobox \"From treasury *\": Main Cash Drawer (CASH-001) ¦ - combobox \"To treasury *\": National Bank — Current (BANK-001)",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 6,
+  "file": "transfer-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "create and confirm",
+  "target": "- button \"Create and confirm\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 7,
+  "file": "transfer-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "the transfer in the list",
+  "target": "- row \"CV-001017 2026-11-16 Transfer between treasuries No party Main Cash Drawer ← National Bank — Current 5,000.00 EGP Confirmed View CV-001017\":",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 8,
+  "file": "transfer-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"Finance & closing\"",
+  "url": "/treasury/treasury-vouchers/aa371734-c839-4053-a510-32852644adda"
+ },
+ {
+  "n": 9,
+  "file": "transfer-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"Journal entries\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 10,
+  "file": "transfer-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001017",
+  "target": "- row \"JE-001970 2026-11-16 Transfer between treasuries Treasury CV-001017 5,000.00 EGP Posted Actions for JE-001970\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 11,
+  "file": "transfer-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "bank debited, cash box credited",
+  "target": "- table:",
+  "url": "/money/journals/JE-001970"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "n": 1,
+  "file": "customer-new-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Selling & collecting",
+  "target": "- button \"Selling & collecting\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "customer-new-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Customers",
+  "target": "- button \"Customers\"",
+  "url": "/sell/sales-hub"
+ },
+ {
+  "n": 3,
+  "file": "customer-new-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "add customer",
+  "target": "- button \"Add customer\"",
+  "url": "/sell/customers"
+ },
+ {
+  "n": 4,
+  "file": "customer-new-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "type the customer name (the only required box)",
+  "target": "- textbox \"Customer name *\": Sunrise Stationery",
+  "url": "/sell/customers"
+ },
+ {
+  "n": 5,
+  "file": "customer-new-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "save",
+  "target": "- button \"Add customer\"",
+  "url": "/sell/customers"
+ },
+ {
+  "n": 6,
+  "file": "customer-new-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "the new customer is in the list",
+  "target": "- row \"Sunrise Stationery C000002 01001234567 30 days Uncategorised 0.00 EGP 0.00 EGP Active Actions for Sunrise Stationery\":",
+  "url": "/sell/customers"
+ }
+]

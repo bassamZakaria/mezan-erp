@@ -1,0 +1,170 @@
+[
+ {
+  "n": 1,
+  "file": "expense-01.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"الخزينة\"",
+  "url": "/dashboard"
+ },
+ {
+  "n": 2,
+  "file": "expense-02.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"السندات النقدية\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 3,
+  "file": "expense-03.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"سند جديد\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 4,
+  "file": "expense-04.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Other expense",
+  "target": "- button \"مصروف آخر مصروف لا يخص مورّداً (إيجار مدفوع، صيانة، مرافق…)\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 5,
+  "file": "expense-05.jpg",
+  "persona": "nadia.shafik",
+  "note": "WARNING: the contra account looks empty, yet Create and confirm is already active",
+  "target": "- combobox \"الحساب المقابل *\": اختر… ¦ - button \"إنشاء وتأكيد\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 6,
+  "file": "expense-06.jpg",
+  "persona": "nadia.shafik",
+  "note": "always open it and choose the expense account yourself",
+  "target": "- option \"5200 — مصروفات الشحن والنقل\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 7,
+  "file": "expense-07.jpg",
+  "persona": "nadia.shafik",
+  "note": "amount and the chosen expense account",
+  "target": "- textbox \"المبلغ\": ¦ - combobox \"الحساب المقابل *\": 5200 — مصروفات الشحن والنقل",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 8,
+  "file": "expense-08.jpg",
+  "persona": "nadia.shafik",
+  "note": "create and confirm",
+  "target": "- button \"إنشاء وتأكيد\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 9,
+  "file": "expense-09.jpg",
+  "persona": "nadia.shafik",
+  "note": "open it to check",
+  "target": "- row \"CV-001012 2026-11-16 مصروف آخر بدون طرف محدد الخزينة الرئيسية − 150.00 ج.م مؤكد عرض CV-001012\":",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 10,
+  "file": "expense-10.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"المالية والإقفال\"",
+  "url": "/treasury/treasury-vouchers/e37cf651-1c17-4040-91d1-ec30dbc638ea"
+ },
+ {
+  "n": 11,
+  "file": "expense-11.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"القيود المحاسبية\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 12,
+  "file": "expense-12.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001012",
+  "target": "- row \"JE-001965 2026-11-16 أجرة نقل بضاعة الخزينة CV-001012 150.00 ج.م مرحل إجراءات JE-001965\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 13,
+  "file": "expense-13.jpg",
+  "persona": "nadia.shafik",
+  "note": "the expense account was debited, the cash box credited",
+  "target": "- table:",
+  "url": "/money/journals/JE-001965"
+ },
+ {
+  "n": 14,
+  "file": "expense-14.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Treasury",
+  "target": "- button \"الخزينة\"",
+  "url": "/money/journals/JE-001965"
+ },
+ {
+  "n": 15,
+  "file": "expense-15.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Cash vouchers",
+  "target": "- button \"السندات النقدية\"",
+  "url": "/treasury/treasury-hub"
+ },
+ {
+  "n": 16,
+  "file": "expense-16.jpg",
+  "persona": "nadia.shafik",
+  "note": "new voucher",
+  "target": "- button \"سند جديد\"",
+  "url": "/treasury/treasury-vouchers"
+ },
+ {
+  "n": 17,
+  "file": "expense-17.jpg",
+  "persona": "nadia.shafik",
+  "note": "choose Other expense",
+  "target": "- button \"مصروف آخر مصروف لا يخص مورّداً (إيجار مدفوع، صيانة، مرافق…)\"",
+  "url": "/treasury/treasury-vouchers/new"
+ },
+ {
+  "n": 18,
+  "file": "expense-18.jpg",
+  "persona": "nadia.shafik",
+  "note": "open workspace Finance & closing",
+  "target": "- button \"المالية والإقفال\"",
+  "url": "/treasury/treasury-vouchers/e91a4b8d-8512-4c41-958a-4985e7bccad2"
+ },
+ {
+  "n": 19,
+  "file": "expense-19.jpg",
+  "persona": "nadia.shafik",
+  "note": "open Journal entries",
+  "target": "- button \"القيود المحاسبية\"",
+  "url": "/money/accounting-hub"
+ },
+ {
+  "n": 20,
+  "file": "expense-20.jpg",
+  "persona": "nadia.shafik",
+  "note": "in Journal entries, search CV-001013",
+  "target": "- row \"JE-001966 2026-11-16 مصروف آخر الخزينة CV-001013 1.00 ج.م مرحل إجراءات JE-001966\":",
+  "url": "/money/journals"
+ },
+ {
+  "n": 21,
+  "file": "expense-21.jpg",
+  "persona": "nadia.shafik",
+  "note": "what happens if you skip the contra account",
+  "target": "- table:",
+  "url": "/money/journals/JE-001966"
+ }
+]
